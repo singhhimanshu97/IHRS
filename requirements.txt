@@ -1,0 +1,9 @@
+# Python 3.12 or newer (tested with 3.13). These exact versions produced the files in results/.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.16.0
+xgboost==3.5.0
+shap==0.54.1
+imbalanced-learn==0.14.2
