@@ -20,7 +20,7 @@ IHRS predicts hospital star ratings, predicts patient severity, and assigns pati
 ## Run the experiments
 
 ```bash
-git clone https://github.com/<user>/IHRS.git
+git clone https://github.com/singhhimanshu97/IHRS
 cd IHRS
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
