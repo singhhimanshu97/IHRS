@@ -1,0 +1,4616 @@
+id,room was Always quiet at night,room was Sometimes or Never quiet at night,room was Usually quiet at night,Quietness - linear mean score,Quietness - star rating
+10001.0,66,6,28,87,4
+10005.0,67,7,26,86,4
+10006.0,67,7,26,86,4
+10007.0,65,2,33,88,4
+10008.0,79,0,21,Not Available,Not Available
+10011.0,64,8,28,85,4
+10012.0,61,8,31,84,3
+10016.0,56,12,32,80,2
+10018.0,89,1,10,Not Available,Not Available
+10019.0,69,3,28,88,4
+10021.0,75,5,20,91,5
+10022.0,85,5,10,Not Available,Not Available
+10023.0,59,12,29,82,3
+10024.0,64,10,26,84,3
+10029.0,67,5,28,87,4
+10033.0,64,9,27,84,3
+10034.0,71,2,27,Not Available,Not Available
+10035.0,65,7,28,86,4
+10036.0,67,4,29,87,4
+10039.0,65,9,26,85,4
+10040.0,58,10,32,82,3
+10044.0,90,0,10,Not Available,Not Available
+10045.0,79,0,21,95,5
+10046.0,70,7,23,88,4
+10049.0,71,3,26,89,5
+10051.0,Not Available,Not Available,Not Available,Not Available,Not Available
+10052.0,76,3,21,92,5
+10055.0,64,8,28,85,4
+10056.0,65,6,29,86,4
+10058.0,91,3,6,Not Available,Not Available
+10059.0,76,4,20,Not Available,Not Available
+10061.0,69,3,28,89,5
+10062.0,59,12,29,Not Available,Not Available
+10065.0,70,2,28,90,5
+10069.0,71,4,25,90,5
+10073.0,65,8,27,Not Available,Not Available
+10078.0,65,7,28,86,4
+10079.0,70,5,25,88,4
+10083.0,69,5,26,88,4
+10085.0,60,6,34,84,3
+10086.0,76,2,22,92,5
+10087.0,57,13,30,81,3
+10089.0,58,10,32,82,3
+10090.0,59,11,30,82,3
+10091.0,88,0,12,Not Available,Not Available
+10092.0,59,12,29,83,3
+10095.0,85,2,13,Not Available,Not Available
+10097.0,77,0,23,94,5
+10099.0,69,7,24,88,4
+10100.0,66,8,26,85,4
+10101.0,66,7,27,86,4
+10102.0,Not Available,Not Available,Not Available,Not Available,Not Available
+10103.0,65,8,27,85,4
+10104.0,70,6,24,88,4
+10108.0,66,5,29,88,4
+10110.0,54,22,24,Not Available,Not Available
+10112.0,66,10,24,85,4
+10113.0,56,12,32,81,3
+10114.0,58,11,31,82,3
+10118.0,66,9,25,85,4
+10120.0,66,3,31,89,5
+10125.0,70,2,28,91,5
+10126.0,77,3,20,92,5
+10128.0,72,3,25,Not Available,Not Available
+10129.0,76,4,20,91,5
+10130.0,66,6,28,87,4
+10131.0,62,10,28,83,3
+10138.0,Not Available,Not Available,Not Available,Not Available,Not Available
+10139.0,56,14,30,79,2
+10144.0,60,8,32,84,3
+10148.0,67,6,27,88,4
+10149.0,62,7,31,85,4
+10150.0,71,8,21,Not Available,Not Available
+10157.0,73,0,27,Not Available,Not Available
+10158.0,69,3,28,90,5
+10164.0,67,5,28,88,4
+10168.0,82,2,16,93,5
+10169.0,64,6,30,86,4
+10173.0,84,0,16,96,5
+10174.0,84,6,10,Not Available,Not Available
+10175.0,74,9,17,Not Available,Not Available
+11300.0,85,1,14,Not Available,Not Available
+11302.0,80,0,20,Not Available,Not Available
+11304.0,64,2,34,Not Available,Not Available
+11305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+11306.0,92,0,8,Not Available,Not Available
+13300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+13301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+20001.0,49,16,35,77,2
+20006.0,65,7,28,86,4
+20008.0,56,7,37,82,3
+20012.0,60,9,31,83,3
+20017.0,54,11,35,81,3
+20018.0,60,9,31,84,3
+20024.0,56,8,36,82,3
+20026.0,50,16,34,76,2
+21301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21306.0,65,8,27,Not Available,Not Available
+21307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21311.0,65,6,29,Not Available,Not Available
+21312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+21313.0,65,4,31,Not Available,Not Available
+21314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+30002.0,52,12,36,80,2
+30006.0,40,24,36,70,1
+30007.0,57,9,34,82,3
+30010.0,44,19,37,73,1
+30011.0,45,22,33,72,1
+30012.0,44,18,38,74,1
+30013.0,55,7,38,82,3
+30014.0,53,12,35,79,2
+30016.0,52,15,33,79,2
+30022.0,40,27,33,69,1
+30023.0,53,14,33,79,2
+30024.0,57,11,32,81,3
+30030.0,47,19,34,74,1
+30036.0,57,11,32,81,3
+30037.0,56,16,28,78,2
+30038.0,48,14,38,78,2
+30043.0,60,10,30,83,3
+30055.0,54,13,33,79,2
+30061.0,40,21,39,72,1
+30062.0,54,11,35,80,2
+30064.0,51,13,36,79,2
+30065.0,51,14,35,79,2
+30069.0,50,13,37,78,2
+30071.0,73,8,19,88,4
+30073.0,51,14,35,79,2
+30074.0,Not Available,Not Available,Not Available,Not Available,Not Available
+30078.0,66,4,30,88,4
+30083.0,52,15,33,78,2
+30084.0,56,15,29,Not Available,Not Available
+30085.0,41,21,38,71,1
+30087.0,54,14,32,79,2
+30088.0,49,15,36,78,2
+30089.0,52,11,37,80,2
+30092.0,47,17,36,75,2
+30093.0,46,19,35,75,2
+30094.0,47,18,35,75,2
+30101.0,45,20,35,74,1
+30103.0,74,4,22,90,5
+30105.0,43,15,42,76,2
+30107.0,67,9,24,85,4
+30108.0,66,7,27,85,4
+30110.0,43,20,37,72,1
+30111.0,43,21,36,72,1
+30112.0,77,3,20,91,5
+30113.0,55,16,29,80,2
+30114.0,48,14,38,77,2
+30115.0,63,8,29,85,4
+30117.0,60,7,33,84,3
+30119.0,61,9,30,84,3
+30121.0,54,12,34,80,2
+30122.0,62,8,30,85,4
+30123.0,67,7,26,86,4
+30130.0,65,6,29,87,4
+30131.0,62,7,31,84,3
+30134.0,64,10,26,86,4
+30136.0,83,1,16,Not Available,Not Available
+30138.0,65,9,26,Not Available,Not Available
+30139.0,72,4,24,89,5
+30146.0,69,6,25,88,4
+30147.0,65,6,29,87,4
+30148.0,59,11,30,82,3
+30152.0,Not Available,Not Available,Not Available,Not Available,Not Available
+30153.0,Not Available,Not Available,Not Available,Not Available,Not Available
+30154.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31300.0,53,12,35,Not Available,Not Available
+31301.0,78,6,16,Not Available,Not Available
+31302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31304.0,59,8,33,Not Available,Not Available
+31305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+31311.0,49,17,34,76,2
+31312.0,80,1,19,Not Available,Not Available
+31313.0,60,7,33,Not Available,Not Available
+31314.0,62,9,29,85,4
+31315.0,59,5,36,Not Available,Not Available
+31317.0,62,5,33,86,4
+31318.0,61,9,30,84,3
+31319.0,61,7,32,85,4
+31320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+33302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+40001.0,64,6,30,86,4
+40002.0,72,3,25,89,5
+40004.0,59,8,33,83,3
+40007.0,58,10,32,82,3
+40010.0,58,10,32,82,3
+40011.0,73,3,24,90,5
+40014.0,58,9,33,84,3
+40015.0,57,8,35,Not Available,Not Available
+40016.0,61,8,31,85,4
+40017.0,67,9,24,85,4
+40018.0,Not Available,Not Available,Not Available,Not Available,Not Available
+40019.0,72,5,23,88,4
+40020.0,59,8,33,84,3
+40022.0,61,9,30,83,3
+40026.0,56,10,34,81,3
+40027.0,64,7,29,85,4
+40029.0,63,9,28,84,3
+40036.0,47,19,34,75,2
+40039.0,62,11,27,83,3
+40041.0,57,9,34,82,3
+40050.0,71,7,22,87,4
+40051.0,65,8,27,85,4
+40055.0,54,13,33,79,2
+40062.0,47,15,38,76,2
+40067.0,78,0,22,94,5
+40069.0,53,15,32,79,2
+40071.0,70,6,24,89,5
+40072.0,79,2,19,Not Available,Not Available
+40076.0,80,8,12,Not Available,Not Available
+40078.0,51,9,40,80,2
+40084.0,63,8,29,84,3
+40088.0,Not Available,Not Available,Not Available,Not Available,Not Available
+40114.0,60,9,31,83,3
+40118.0,68,7,25,87,4
+40119.0,60,7,33,85,4
+40132.0,Not Available,Not Available,Not Available,Not Available,Not Available
+40134.0,73,4,23,89,5
+40137.0,60,8,32,83,3
+40147.0,87,2,11,95,5
+40153.0,60,6,34,Not Available,Not Available
+40154.0,73,5,22,89,5
+40156.0,73,3,24,Not Available,Not Available
+40161.0,77,5,18,90,5
+40164.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41300.0,65,4,31,Not Available,Not Available
+41302.0,63,4,33,Not Available,Not Available
+41303.0,78,0,22,Not Available,Not Available
+41305.0,69,4,27,Not Available,Not Available
+41306.0,70,0,30,Not Available,Not Available
+41307.0,70,4,26,Not Available,Not Available
+41308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41310.0,58,4,38,Not Available,Not Available
+41311.0,72,1,27,91,5
+41312.0,82,3,15,Not Available,Not Available
+41313.0,81,2,17,Not Available,Not Available
+41314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41318.0,69,3,28,Not Available,Not Available
+41320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+41321.0,74,4,22,Not Available,Not Available
+41322.0,74,0,26,Not Available,Not Available
+41323.0,84,6,10,Not Available,Not Available
+41324.0,70,5,25,Not Available,Not Available
+41326.0,57,13,30,Not Available,Not Available
+41327.0,72,3,25,Not Available,Not Available
+41328.0,78,0,22,Not Available,Not Available
+41329.0,70,9,21,Not Available,Not Available
+41330.0,73,5,22,89,5
+41331.0,47,9,44,Not Available,Not Available
+41332.0,75,4,21,92,5
+43300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+43301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50002.0,51,15,34,78,2
+50006.0,42,22,36,72,1
+50007.0,54,11,35,80,2
+50008.0,49,16,35,76,2
+50009.0,44,16,40,75,2
+50013.0,39,23,38,70,1
+50014.0,62,8,30,84,3
+50017.0,53,11,36,80,2
+50022.0,44,23,33,71,1
+50024.0,53,15,32,79,2
+50025.0,53,14,33,78,2
+50026.0,49,16,35,76,2
+50028.0,55,13,32,80,2
+50030.0,34,28,38,66,1
+50036.0,49,17,34,76,2
+50038.0,42,18,40,74,1
+50039.0,42,17,41,75,2
+50040.0,46,23,31,73,1
+50042.0,41,18,41,72,1
+50043.0,58,11,31,81,3
+50045.0,48,24,28,72,1
+50047.0,57,12,31,81,3
+50054.0,57,13,30,79,2
+50055.0,58,9,33,82,3
+50056.0,38,27,35,67,1
+50057.0,51,13,36,79,2
+50058.0,51,18,31,76,2
+50060.0,46,26,28,70,1
+50063.0,43,18,39,74,1
+50067.0,49,15,36,Not Available,Not Available
+50069.0,59,14,27,81,3
+50070.0,42,22,36,72,1
+50071.0,44,16,40,75,2
+50072.0,35,28,37,67,1
+50073.0,49,13,38,78,2
+50075.0,49,16,35,76,2
+50076.0,42,19,39,73,1
+50077.0,45,19,36,73,1
+50078.0,52,16,32,78,2
+50082.0,48,15,37,77,2
+50084.0,39,23,38,70,1
+50089.0,47,19,34,75,2
+50090.0,53,8,39,81,3
+50091.0,36,29,35,66,1
+50093.0,48,17,35,76,2
+50099.0,49,16,35,77,2
+50100.0,60,8,32,83,3
+50101.0,48,17,35,75,2
+50102.0,55,14,31,79,2
+50103.0,52,22,26,75,2
+50104.0,54,14,32,80,2
+50107.0,52,15,33,78,2
+50108.0,49,15,36,77,2
+50110.0,45,23,32,73,1
+50112.0,52,16,32,77,2
+50113.0,49,12,39,77,2
+50115.0,48,15,37,77,2
+50116.0,43,17,40,74,1
+50118.0,40,19,41,72,1
+50121.0,49,15,36,77,2
+50122.0,42,30,28,68,1
+50124.0,37,25,38,68,1
+50125.0,51,17,32,77,2
+50126.0,46,16,38,75,2
+50127.0,45,14,41,76,2
+50128.0,42,18,40,73,1
+50129.0,52,14,34,78,2
+50131.0,53,14,33,79,2
+50132.0,53,17,30,77,2
+50133.0,45,19,36,74,1
+50135.0,41,27,32,68,1
+50136.0,40,18,42,72,1
+50137.0,54,13,33,80,2
+50138.0,53,14,33,79,2
+50139.0,56,12,32,81,3
+50140.0,62,9,29,84,3
+50145.0,56,13,31,80,2
+50149.0,45,21,34,73,1
+50150.0,39,20,41,71,1
+50152.0,48,17,35,76,2
+50158.0,34,29,37,67,1
+50159.0,47,18,35,74,1
+50167.0,36,24,40,69,1
+50168.0,53,12,35,80,2
+50169.0,54,11,35,81,3
+50174.0,36,22,42,69,1
+50179.0,42,25,33,70,1
+50180.0,53,13,34,79,2
+50191.0,50,14,36,78,2
+50192.0,49,19,32,75,2
+50194.0,52,16,32,77,2
+50195.0,51,14,35,78,2
+50197.0,58,9,33,83,3
+50204.0,56,12,32,81,3
+50211.0,40,23,37,72,1
+50222.0,59,13,28,81,3
+50224.0,55,11,34,81,3
+50226.0,47,18,35,75,2
+50228.0,53,13,34,79,2
+50230.0,47,21,32,74,1
+50231.0,44,21,35,73,1
+50232.0,38,24,38,69,1
+50234.0,62,7,31,84,3
+50235.0,51,16,33,78,2
+50236.0,47,12,41,78,2
+50238.0,49,16,35,76,2
+50239.0,48,19,33,75,2
+50242.0,33,26,41,67,1
+50243.0,38,26,36,68,1
+50245.0,50,19,31,76,2
+50248.0,40,22,38,71,1
+50254.0,45,18,37,74,1
+50257.0,58,15,27,Not Available,Not Available
+50261.0,50,15,35,77,2
+50262.0,48,20,32,74,1
+50272.0,49,15,36,78,2
+50276.0,47,18,35,75,2
+50278.0,44,16,40,75,2
+50279.0,48,15,37,76,2
+50280.0,38,24,38,69,1
+50281.0,51,17,32,77,2
+50283.0,44,17,39,74,1
+50289.0,48,19,33,74,1
+50290.0,62,13,25,82,3
+50291.0,57,9,34,82,3
+50292.0,41,17,42,73,1
+50295.0,46,17,37,74,1
+50298.0,59,11,30,82,3
+50300.0,39,26,35,69,1
+50301.0,30,25,45,66,1
+50305.0,43,21,36,72,1
+50308.0,47,15,38,76,2
+50309.0,48,15,37,77,2
+50313.0,46,15,39,76,2
+50315.0,37,31,32,66,1
+50320.0,50,16,34,77,2
+50324.0,60,9,31,83,3
+50327.0,55,12,33,81,3
+50329.0,37,25,38,68,1
+50334.0,44,18,38,74,1
+50335.0,41,17,42,74,1
+50336.0,55,14,31,79,2
+50342.0,47,18,35,75,2
+50348.0,52,12,36,79,2
+50350.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50351.0,56,12,32,81,3
+50352.0,59,8,33,84,3
+50353.0,52,15,33,78,2
+50357.0,66,11,23,85,4
+50360.0,47,14,39,77,2
+50367.0,47,15,38,77,2
+50373.0,45,15,40,76,2
+50376.0,35,31,34,65,1
+50378.0,38,29,33,67,1
+50380.0,37,24,39,69,1
+50382.0,43,24,33,71,1
+50390.0,40,27,33,69,1
+50393.0,50,14,36,79,2
+50394.0,60,9,31,83,3
+50396.0,62,7,31,85,4
+50407.0,58,13,29,81,3
+50411.0,55,12,33,81,3
+50414.0,44,17,39,74,1
+50417.0,49,11,40,79,2
+50424.0,61,9,30,84,3
+50425.0,31,29,40,64,1
+50426.0,37,25,38,68,1
+50438.0,55,11,34,80,2
+50441.0,59,14,27,81,3
+50444.0,53,12,35,80,2
+50454.0,60,10,30,83,3
+50455.0,43,18,39,74,1
+50457.0,39,30,31,67,1
+50464.0,38,24,38,69,1
+50468.0,36,31,33,63,1
+50471.0,37,22,41,71,1
+50481.0,44,21,35,72,1
+50485.0,46,19,35,74,1
+50488.0,51,12,37,79,2
+50492.0,51,18,31,75,2
+50496.0,50,12,38,78,2
+50498.0,48,13,39,77,2
+50503.0,43,19,38,73,1
+50506.0,37,25,38,68,1
+50510.0,33,28,39,66,1
+50512.0,43,19,38,73,1
+50515.0,56,11,33,81,3
+50516.0,47,18,35,75,2
+50517.0,50,20,30,75,2
+50523.0,42,24,34,70,1
+50526.0,35,32,33,64,1
+50528.0,48,12,40,78,2
+50534.0,41,24,35,70,1
+50537.0,46,16,38,76,2
+50541.0,57,10,33,82,3
+50543.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50546.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50549.0,59,8,33,83,3
+50551.0,27,37,36,59,1
+50557.0,44,19,37,73,1
+50561.0,52,15,33,78,2
+50567.0,51,19,30,76,2
+50570.0,39,23,38,70,1
+50573.0,49,16,35,77,2
+50580.0,47,19,34,75,2
+50581.0,39,25,36,69,1
+50586.0,49,16,35,77,2
+50588.0,45,22,33,73,1
+50589.0,45,22,33,73,1
+50590.0,46,17,37,75,2
+50597.0,38,24,38,69,1
+50599.0,37,26,37,68,1
+50603.0,45,19,36,74,1
+50604.0,39,23,38,70,1
+50608.0,50,15,35,76,2
+50609.0,63,9,28,84,3
+50624.0,45,19,36,74,1
+50625.0,49,17,34,76,2
+50633.0,44,21,35,72,1
+50636.0,38,22,40,70,1
+50641.0,51,18,31,76,2
+50663.0,34,41,25,59,1
+50668.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50674.0,41,17,42,73,1
+50677.0,46,23,31,73,1
+50678.0,46,18,36,74,1
+50684.0,37,25,38,68,1
+50686.0,46,16,38,76,2
+50689.0,47,19,34,75,2
+50690.0,44,19,37,74,1
+50696.0,56,11,33,81,3
+50697.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50701.0,45,22,33,72,1
+50704.0,43,23,34,71,1
+50708.0,77,4,19,91,5
+50709.0,51,17,32,77,2
+50710.0,53,11,36,80,2
+50714.0,69,4,27,88,4
+50717.0,60,10,30,83,3
+50723.0,48,16,36,77,2
+50724.0,57,11,32,81,3
+50726.0,76,5,19,Not Available,Not Available
+50735.0,45,20,35,74,1
+50736.0,52,19,29,76,2
+50737.0,44,21,35,72,1
+50738.0,49,19,32,75,2
+50739.0,43,29,28,69,1
+50740.0,45,17,38,75,2
+50744.0,30,39,31,62,1
+50745.0,54,19,27,77,2
+50746.0,37,23,40,69,1
+50747.0,40,26,34,69,1
+50748.0,48,17,35,76,2
+50755.0,38,24,38,70,1
+50757.0,40,23,37,71,1
+50758.0,51,18,31,77,2
+50760.0,48,14,38,77,2
+50761.0,44,20,36,73,1
+50763.0,59,18,23,Not Available,Not Available
+50764.0,42,24,34,70,1
+50765.0,47,17,36,75,2
+50766.0,70,7,23,Not Available,Not Available
+50767.0,53,12,35,80,2
+50769.0,69,6,25,87,4
+50770.0,49,17,34,76,2
+50771.0,22,52,26,50,1
+50772.0,39,23,38,70,1
+50775.0,46,17,37,75,2
+50776.0,44,28,28,70,1
+50777.0,48,16,36,76,2
+50778.0,60,9,31,84,3
+50779.0,52,16,32,77,2
+50780.0,50,21,29,73,1
+50782.0,62,11,27,83,3
+50783.0,43,28,29,Not Available,Not Available
+50784.0,51,18,31,76,2
+50785.0,63,13,24,82,3
+50854.0,Not Available,Not Available,Not Available,Not Available,Not Available
+50855.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51301.0,61,5,34,85,4
+51302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51303.0,68,5,27,Not Available,Not Available
+51304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51305.0,49,8,43,Not Available,Not Available
+51306.0,16,37,47,Not Available,Not Available
+51307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51310.0,64,9,27,84,3
+51311.0,60,16,24,Not Available,Not Available
+51312.0,67,3,30,Not Available,Not Available
+51314.0,64,10,26,Not Available,Not Available
+51315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51316.0,52,16,32,77,2
+51317.0,50,15,35,77,2
+51318.0,64,8,28,84,3
+51319.0,65,7,28,86,4
+51320.0,49,12,39,79,2
+51321.0,59,15,26,Not Available,Not Available
+51323.0,73,6,21,Not Available,Not Available
+51324.0,58,7,35,Not Available,Not Available
+51325.0,56,13,31,81,3
+51326.0,60,7,33,Not Available,Not Available
+51327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51328.0,70,3,27,89,5
+51329.0,53,9,38,81,3
+51330.0,70,5,25,Not Available,Not Available
+51331.0,74,2,24,Not Available,Not Available
+51332.0,63,9,28,84,3
+51333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51334.0,46,19,35,Not Available,Not Available
+51335.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51336.0,55,8,37,Not Available,Not Available
+51337.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+51339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+53311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+60001.0,54,8,38,82,3
+60003.0,67,6,27,87,4
+60004.0,62,6,32,84,3
+60006.0,65,5,30,86,4
+60008.0,61,10,29,83,3
+60009.0,56,11,33,81,3
+60010.0,54,11,35,80,2
+60011.0,56,10,34,82,3
+60012.0,61,6,33,85,4
+60013.0,63,5,32,86,4
+60014.0,67,6,27,87,4
+60015.0,55,13,32,80,2
+60020.0,56,13,31,80,2
+60022.0,47,15,38,76,2
+60023.0,58,9,33,83,3
+60024.0,55,11,34,80,2
+60027.0,69,6,25,87,4
+60028.0,69,4,27,88,4
+60030.0,57,11,32,82,3
+60031.0,58,10,32,82,3
+60032.0,62,8,30,84,3
+60034.0,54,12,34,79,2
+60044.0,69,7,24,86,4
+60049.0,65,3,32,87,4
+60054.0,59,9,32,83,3
+60064.0,61,10,29,83,3
+60065.0,51,17,32,77,2
+60071.0,65,9,26,85,4
+60075.0,63,9,28,84,3
+60076.0,68,3,29,89,5
+60096.0,73,3,24,90,5
+60100.0,59,8,33,83,3
+60103.0,64,7,29,85,4
+60104.0,66,7,27,86,4
+60107.0,Not Available,Not Available,Not Available,Not Available,Not Available
+60112.0,58,11,31,82,3
+60113.0,57,8,35,83,3
+60114.0,68,5,27,87,4
+60116.0,63,6,31,86,4
+60117.0,62,5,33,85,4
+60118.0,69,6,25,87,4
+60119.0,59,8,33,83,3
+60124.0,77,5,18,90,5
+60125.0,64,7,29,85,4
+60126.0,64,5,31,87,4
+60128.0,64,8,28,85,4
+60129.0,67,4,29,Not Available,Not Available
+60130.0,76,3,21,Not Available,Not Available
+60131.0,64,7,29,85,4
+60132.0,67,6,27,87,4
+60133.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61301.0,71,2,27,90,5
+61302.0,76,0,24,Not Available,Not Available
+61303.0,70,3,27,Not Available,Not Available
+61304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61306.0,67,8,25,Not Available,Not Available
+61307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61308.0,64,9,27,Not Available,Not Available
+61309.0,73,2,25,Not Available,Not Available
+61310.0,65,3,32,Not Available,Not Available
+61311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61312.0,63,1,36,Not Available,Not Available
+61313.0,70,5,25,Not Available,Not Available
+61314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61316.0,67,9,24,Not Available,Not Available
+61317.0,72,3,25,89,5
+61318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61320.0,72,4,24,Not Available,Not Available
+61321.0,77,7,16,Not Available,Not Available
+61322.0,68,6,26,88,4
+61323.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61324.0,79,2,19,92,5
+61325.0,65,2,33,88,4
+61326.0,62,12,26,Not Available,Not Available
+61327.0,74,10,16,88,4
+61328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61336.0,55,8,37,Not Available,Not Available
+61343.0,Not Available,Not Available,Not Available,Not Available,Not Available
+61344.0,64,7,29,86,4
+63301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+63303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+70002.0,44,19,37,73,1
+70003.0,50,15,35,77,2
+70004.0,53,10,37,81,3
+70005.0,40,21,39,72,1
+70006.0,67,7,26,86,4
+70007.0,46,15,39,76,2
+70008.0,59,9,32,83,3
+70010.0,50,16,34,77,2
+70011.0,42,22,36,72,1
+70012.0,53,20,27,Not Available,Not Available
+70016.0,44,19,37,74,1
+70017.0,60,9,31,83,3
+70018.0,57,12,31,80,2
+70020.0,52,12,36,79,2
+70021.0,41,21,38,72,1
+70022.0,47,19,34,74,1
+70024.0,42,20,38,72,1
+70025.0,40,23,37,70,1
+70027.0,45,20,35,73,1
+70028.0,53,15,32,78,2
+70029.0,51,14,35,78,2
+70031.0,57,14,29,80,2
+70033.0,46,17,37,76,2
+70034.0,50,12,38,80,2
+70035.0,43,22,35,72,1
+70036.0,55,8,37,82,3
+70038.0,Not Available,Not Available,Not Available,Not Available,Not Available
+70040.0,Not Available,Not Available,Not Available,Not Available,Not Available
+73300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+80001.0,47,17,36,76,2
+80003.0,53,18,29,77,2
+80004.0,47,18,35,74,1
+80006.0,56,10,34,82,3
+80007.0,42,18,40,73,1
+80009.0,63,8,29,84,3
+83300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+90001.0,47,18,35,76,2
+90003.0,51,19,30,76,2
+90004.0,52,16,32,77,2
+90005.0,63,8,29,84,3
+90008.0,51,19,30,Not Available,Not Available
+90011.0,44,24,32,71,1
+93300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+100001.0,57,12,31,81,3
+100002.0,54,13,33,79,2
+100006.0,59,10,31,83,3
+100007.0,66,8,26,86,4
+100008.0,60,11,29,82,3
+100012.0,55,12,33,81,3
+100014.0,46,16,38,75,2
+100017.0,55,13,32,80,2
+100018.0,49,17,34,76,2
+100019.0,55,14,31,80,2
+100022.0,58,15,27,80,2
+100023.0,43,21,36,71,1
+100025.0,56,12,32,81,3
+100026.0,58,11,31,82,3
+100028.0,54,14,32,80,2
+100029.0,50,21,29,74,1
+100030.0,64,9,27,85,4
+100032.0,55,12,33,81,3
+100034.0,59,12,29,81,3
+100035.0,45,20,35,72,1
+100038.0,49,22,29,73,1
+100039.0,53,16,31,78,2
+100040.0,59,8,33,84,3
+100043.0,61,9,30,84,3
+100044.0,41,23,36,71,1
+100045.0,53,12,35,79,2
+100046.0,52,14,34,79,2
+100047.0,49,17,34,76,2
+100049.0,56,13,31,80,2
+100050.0,65,11,24,84,3
+100051.0,53,14,33,79,2
+100052.0,53,14,33,79,2
+100053.0,60,13,27,81,3
+100054.0,58,10,32,82,3
+100055.0,50,14,36,77,2
+100057.0,57,10,33,82,3
+100062.0,52,14,34,78,2
+100063.0,56,13,31,80,2
+100067.0,63,9,28,84,3
+100068.0,64,8,28,84,3
+100069.0,69,9,22,86,4
+100071.0,48,17,35,76,2
+100072.0,65,6,29,86,4
+100073.0,42,22,36,72,1
+100075.0,69,7,24,87,4
+100077.0,36,28,36,67,1
+100080.0,52,17,31,76,2
+100084.0,51,13,36,78,2
+100086.0,58,12,30,81,3
+100087.0,50,17,33,76,2
+100088.0,64,9,27,85,4
+100090.0,48,15,37,76,2
+100092.0,60,11,29,82,3
+100093.0,59,9,32,82,3
+100099.0,58,10,32,82,3
+100105.0,48,17,35,76,2
+100107.0,54,14,32,79,2
+100109.0,54,11,35,80,2
+100110.0,62,12,26,82,3
+100113.0,56,11,33,81,3
+100117.0,62,7,31,84,3
+100118.0,55,10,35,81,3
+100121.0,65,7,28,86,4
+100122.0,56,11,33,80,2
+100124.0,55,11,34,81,3
+100125.0,63,9,28,84,3
+100126.0,50,15,35,77,2
+100127.0,52,13,35,79,2
+100128.0,54,15,31,78,2
+100130.0,77,7,16,Not Available,Not Available
+100131.0,69,7,24,86,4
+100132.0,56,9,35,81,3
+100134.0,66,6,28,Not Available,Not Available
+100135.0,52,13,35,78,2
+100137.0,56,13,31,80,2
+100140.0,66,9,25,85,4
+100142.0,68,5,27,87,4
+100150.0,58,11,31,81,3
+100151.0,68,5,27,87,4
+100154.0,61,12,27,82,3
+100156.0,56,11,33,80,2
+100157.0,56,11,33,81,3
+100161.0,52,15,33,78,2
+100166.0,54,11,35,80,2
+100167.0,65,10,25,84,3
+100168.0,43,23,34,71,1
+100173.0,58,12,30,81,3
+100175.0,55,8,37,81,3
+100176.0,42,22,36,72,1
+100177.0,51,15,34,77,2
+100179.0,61,11,28,82,3
+100180.0,61,9,30,83,3
+100181.0,52,18,30,Not Available,Not Available
+100183.0,61,14,25,81,3
+100187.0,52,16,32,77,2
+100189.0,47,20,33,74,1
+100191.0,58,8,34,83,3
+100200.0,54,17,29,77,2
+100204.0,50,16,34,76,2
+100206.0,70,6,24,88,4
+100209.0,62,14,24,81,3
+100211.0,52,15,33,78,2
+100212.0,50,18,32,75,2
+100213.0,38,23,39,69,1
+100217.0,55,11,34,81,3
+100220.0,57,11,32,82,3
+100223.0,60,11,29,82,3
+100224.0,49,21,30,73,1
+100226.0,58,14,28,80,2
+100228.0,55,12,33,80,2
+100230.0,66,10,24,85,4
+100231.0,57,9,34,82,3
+100232.0,47,17,36,75,2
+100236.0,42,27,31,68,1
+100238.0,46,18,36,74,1
+100242.0,54,14,32,78,2
+100243.0,57,14,29,79,2
+100244.0,53,13,34,80,2
+100246.0,46,22,32,72,1
+100248.0,47,15,38,76,2
+100249.0,42,22,36,71,1
+100252.0,52,9,39,80,2
+100253.0,53,13,34,79,2
+100254.0,61,9,30,83,3
+100256.0,43,21,36,72,1
+100258.0,39,27,34,68,1
+100259.0,49,13,38,78,2
+100260.0,54,12,34,80,2
+100264.0,44,17,39,74,1
+100265.0,58,10,32,82,3
+100266.0,63,7,30,85,4
+100267.0,47,15,38,76,2
+100268.0,39,29,32,66,1
+100269.0,47,22,31,73,1
+100275.0,51,19,30,75,2
+100276.0,56,12,32,81,3
+100277.0,Not Available,Not Available,Not Available,Not Available,Not Available
+100281.0,66,9,25,85,4
+100284.0,59,12,29,81,3
+100285.0,67,7,26,86,4
+100286.0,51,12,37,79,2
+100287.0,57,15,28,79,2
+100288.0,51,18,31,75,2
+100289.0,61,11,28,82,3
+100290.0,51,16,33,77,2
+100291.0,52,14,34,78,2
+100292.0,61,6,33,85,4
+100296.0,61,13,26,82,3
+100298.0,Not Available,Not Available,Not Available,Not Available,Not Available
+100299.0,48,14,38,77,2
+100302.0,45,19,36,74,1
+100307.0,56,12,32,81,3
+100313.0,82,2,16,Not Available,Not Available
+100314.0,70,8,22,87,4
+100315.0,66,7,27,86,4
+100316.0,56,11,33,81,3
+100319.0,71,5,24,88,4
+100320.0,67,6,27,87,4
+100321.0,60,11,29,82,3
+100329.0,64,8,28,85,4
+100330.0,72,6,22,89,5
+100350.0,70,6,24,88,4
+100359.0,66,7,27,86,4
+100360.0,72,7,21,88,4
+100361.0,69,5,26,88,4
+100362.0,Not Available,Not Available,Not Available,Not Available,Not Available
+100363.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101303.0,79,0,21,Not Available,Not Available
+101304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101308.0,73,5,22,Not Available,Not Available
+101309.0,60,12,28,Not Available,Not Available
+101311.0,51,0,49,Not Available,Not Available
+101312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101313.0,72,5,23,Not Available,Not Available
+101314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+101315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+103300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+103301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+103304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110001.0,57,11,32,81,3
+110002.0,65,6,29,87,4
+110003.0,63,7,30,85,4
+110005.0,64,7,29,85,4
+110006.0,62,8,30,84,3
+110007.0,65,7,28,85,4
+110008.0,66,6,28,87,4
+110010.0,71,5,24,89,5
+110011.0,64,7,29,86,4
+110015.0,57,10,33,81,3
+110016.0,56,11,33,81,3
+110018.0,56,11,33,81,3
+110023.0,69,6,25,87,4
+110024.0,54,13,33,80,2
+110025.0,59,9,32,83,3
+110027.0,75,2,23,91,5
+110028.0,63,10,27,84,3
+110029.0,50,16,34,77,2
+110030.0,58,10,32,82,3
+110031.0,58,13,29,80,2
+110032.0,74,2,24,91,5
+110034.0,55,16,29,78,2
+110035.0,53,15,32,78,2
+110036.0,52,14,34,78,2
+110038.0,70,6,24,88,4
+110041.0,53,9,38,81,3
+110042.0,66,7,27,86,4
+110043.0,59,10,31,82,3
+110044.0,73,5,22,89,5
+110045.0,69,4,27,88,4
+110046.0,61,9,30,84,3
+110050.0,70,4,26,Not Available,Not Available
+110051.0,60,5,35,85,4
+110054.0,63,9,28,84,3
+110064.0,57,14,29,80,2
+110069.0,61,10,29,83,3
+110071.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110073.0,73,0,27,91,5
+110074.0,65,7,28,85,4
+110075.0,70,4,26,89,5
+110076.0,61,11,28,83,3
+110078.0,62,11,27,83,3
+110079.0,47,23,30,72,1
+110082.0,56,16,28,79,2
+110083.0,64,9,27,84,3
+110086.0,71,6,23,Not Available,Not Available
+110087.0,62,8,30,84,3
+110089.0,65,9,26,85,4
+110091.0,62,8,30,84,3
+110092.0,63,3,34,88,4
+110095.0,69,6,25,87,4
+110100.0,75,3,22,Not Available,Not Available
+110101.0,79,1,20,Not Available,Not Available
+110104.0,68,7,25,86,4
+110105.0,71,6,23,88,4
+110107.0,59,10,31,82,3
+110109.0,67,4,29,89,5
+110111.0,73,3,24,90,5
+110113.0,82,4,14,Not Available,Not Available
+110121.0,67,7,26,Not Available,Not Available
+110122.0,69,6,25,87,4
+110124.0,69,5,26,87,4
+110125.0,71,7,22,88,4
+110128.0,73,5,22,89,5
+110129.0,65,8,27,85,4
+110132.0,66,9,25,Not Available,Not Available
+110135.0,67,4,29,Not Available,Not Available
+110142.0,68,6,26,87,4
+110143.0,56,15,29,79,2
+110146.0,62,9,29,84,3
+110150.0,62,13,25,82,3
+110153.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110161.0,62,9,29,84,3
+110164.0,64,8,28,85,4
+110165.0,57,16,27,80,2
+110168.0,60,10,30,83,3
+110177.0,55,17,28,78,2
+110184.0,61,10,29,83,3
+110190.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110191.0,52,16,32,77,2
+110192.0,56,14,30,80,2
+110194.0,67,3,30,Not Available,Not Available
+110198.0,43,18,39,73,1
+110200.0,60,9,31,83,3
+110201.0,71,7,22,88,4
+110209.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110215.0,63,8,29,84,3
+110225.0,59,11,30,82,3
+110226.0,73,9,18,88,4
+110229.0,61,9,30,83,3
+110230.0,64,9,27,84,3
+110233.0,75,4,21,90,5
+110234.0,Not Available,Not Available,Not Available,Not Available,Not Available
+110236.0,73,4,23,Not Available,Not Available
+110237.0,66,8,26,86,4
+110252.0,66,5,29,87,4
+111302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111304.0,75,3,22,91,5
+111305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111306.0,74,4,22,Not Available,Not Available
+111308.0,74,4,22,Not Available,Not Available
+111310.0,82,3,15,93,5
+111311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111314.0,59,12,29,Not Available,Not Available
+111316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111318.0,56,12,32,Not Available,Not Available
+111319.0,64,6,30,Not Available,Not Available
+111320.0,71,2,27,Not Available,Not Available
+111323.0,78,5,17,91,5
+111324.0,60,0,40,Not Available,Not Available
+111325.0,91,2,7,Not Available,Not Available
+111326.0,66,11,23,Not Available,Not Available
+111327.0,74,2,24,91,5
+111328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111329.0,69,5,26,88,4
+111330.0,70,3,27,Not Available,Not Available
+111331.0,76,1,23,Not Available,Not Available
+111332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111333.0,76,0,24,Not Available,Not Available
+111334.0,81,0,19,Not Available,Not Available
+111335.0,65,11,24,Not Available,Not Available
+111336.0,Not Available,Not Available,Not Available,Not Available,Not Available
+111337.0,63,7,30,85,4
+113300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+113301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+120001.0,53,15,32,78,2
+120002.0,51,15,34,77,2
+120004.0,60,8,32,82,3
+120005.0,37,23,40,69,1
+120006.0,68,8,24,86,4
+120007.0,49,13,38,78,2
+120011.0,54,11,35,80,2
+120014.0,61,8,31,84,3
+120019.0,44,27,29,70,1
+120022.0,55,10,35,81,3
+120026.0,55,9,36,81,3
+120028.0,58,10,32,82,3
+121300.0,65,10,25,Not Available,Not Available
+121301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121304.0,61,5,34,Not Available,Not Available
+121305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+121308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+123300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+123301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+130002.0,60,9,31,83,3
+130003.0,51,14,35,78,2
+130006.0,59,7,34,83,3
+130007.0,55,8,37,83,3
+130013.0,66,6,28,87,4
+130014.0,66,3,31,87,4
+130018.0,54,10,36,81,3
+130025.0,58,7,35,84,3
+130028.0,55,9,36,81,3
+130049.0,50,14,36,77,2
+130063.0,77,7,16,90,5
+130065.0,49,12,39,78,2
+130066.0,72,5,23,89,5
+130071.0,63,6,31,85,4
+130073.0,65,10,25,Not Available,Not Available
+130074.0,68,3,29,88,4
+131301.0,71,0,29,Not Available,Not Available
+131302.0,76,5,19,Not Available,Not Available
+131303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131305.0,78,2,20,Not Available,Not Available
+131307.0,69,6,25,Not Available,Not Available
+131308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131309.0,76,11,13,Not Available,Not Available
+131310.0,73,8,19,Not Available,Not Available
+131311.0,66,3,31,Not Available,Not Available
+131312.0,63,10,27,Not Available,Not Available
+131313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131314.0,79,0,21,Not Available,Not Available
+131315.0,68,5,27,Not Available,Not Available
+131316.0,84,1,15,Not Available,Not Available
+131317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131318.0,88,0,12,Not Available,Not Available
+131319.0,62,6,32,Not Available,Not Available
+131320.0,37,23,40,Not Available,Not Available
+131321.0,61,9,30,Not Available,Not Available
+131322.0,67,5,28,87,4
+131323.0,62,6,32,85,4
+131324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+131325.0,54,8,38,81,3
+131326.0,59,6,35,84,3
+131327.0,68,6,26,87,4
+131328.0,66,5,29,87,4
+140001.0,57,9,34,82,3
+140002.0,59,11,30,83,3
+140007.0,60,10,30,83,3
+140008.0,59,9,32,83,3
+140010.0,62,8,30,84,3
+140011.0,54,15,31,78,2
+140012.0,58,10,32,83,3
+140013.0,46,13,41,77,2
+140015.0,60,8,32,83,3
+140018.0,50,23,27,74,1
+140029.0,49,13,38,78,2
+140030.0,64,7,29,85,4
+140032.0,63,7,30,85,4
+140034.0,59,6,35,84,3
+140043.0,52,9,39,81,3
+140046.0,62,7,31,85,4
+140048.0,58,13,29,81,3
+140049.0,56,15,29,79,2
+140052.0,53,13,34,80,2
+140053.0,56,11,33,81,3
+140054.0,49,13,38,78,2
+140059.0,61,7,32,86,4
+140062.0,53,8,39,81,3
+140063.0,57,13,30,80,2
+140064.0,53,13,34,79,2
+140065.0,63,7,30,85,4
+140067.0,47,15,38,76,2
+140068.0,53,20,27,76,2
+140077.0,77,6,17,Not Available,Not Available
+140080.0,51,17,32,78,2
+140082.0,55,17,28,77,2
+140083.0,53,26,21,Not Available,Not Available
+140084.0,57,13,30,80,2
+140088.0,65,8,27,85,4
+140089.0,60,6,34,84,3
+140091.0,57,11,32,81,3
+140093.0,50,13,37,78,2
+140095.0,55,14,31,80,2
+140100.0,85,1,14,Not Available,Not Available
+140101.0,47,16,37,76,2
+140103.0,61,8,31,Not Available,Not Available
+140110.0,57,11,32,81,3
+140113.0,54,10,36,81,3
+140114.0,49,17,34,76,2
+140115.0,63,11,26,85,4
+140116.0,63,6,31,86,4
+140117.0,55,11,34,82,3
+140119.0,70,6,24,88,4
+140120.0,56,10,34,82,3
+140122.0,59,8,33,83,3
+140124.0,49,20,31,75,2
+140125.0,52,16,32,77,2
+140127.0,60,8,32,83,3
+140130.0,66,9,25,85,4
+140133.0,47,26,27,70,1
+140135.0,57,10,33,82,3
+140137.0,81,3,16,Not Available,Not Available
+140145.0,68,5,27,87,4
+140147.0,53,6,41,82,3
+140148.0,57,9,34,83,3
+140150.0,52,17,31,77,2
+140155.0,60,10,30,84,3
+140158.0,63,13,24,83,3
+140160.0,62,9,29,84,3
+140161.0,58,16,26,80,2
+140162.0,54,9,37,81,3
+140164.0,59,9,32,83,3
+140166.0,57,9,34,82,3
+140172.0,57,11,32,82,3
+140174.0,60,8,32,85,4
+140177.0,49,22,29,Not Available,Not Available
+140179.0,63,9,28,84,3
+140180.0,57,10,33,82,3
+140181.0,54,20,26,Not Available,Not Available
+140182.0,51,17,32,77,2
+140184.0,51,16,33,77,2
+140185.0,67,6,27,88,4
+140186.0,56,10,34,82,3
+140187.0,71,4,25,89,5
+140189.0,57,11,32,81,3
+140191.0,49,18,33,76,2
+140197.0,Not Available,Not Available,Not Available,Not Available,Not Available
+140200.0,67,7,26,86,4
+140202.0,61,9,30,83,3
+140206.0,44,24,32,72,1
+140208.0,49,16,35,77,2
+140209.0,48,14,38,77,2
+140210.0,66,9,25,Not Available,Not Available
+140211.0,66,6,28,86,4
+140213.0,63,9,28,84,3
+140217.0,58,12,30,82,3
+140223.0,47,17,36,75,2
+140224.0,57,12,31,82,3
+140228.0,55,11,34,81,3
+140231.0,60,8,32,83,3
+140233.0,54,11,35,80,2
+140239.0,58,8,34,83,3
+140242.0,65,6,29,86,4
+140251.0,35,34,31,61,1
+140252.0,54,13,33,80,2
+140258.0,55,11,34,82,3
+140275.0,54,10,36,80,2
+140276.0,50,13,37,78,2
+140280.0,50,12,38,79,2
+140281.0,67,6,27,87,4
+140286.0,62,6,32,85,4
+140288.0,64,8,28,85,4
+140289.0,60,8,32,84,3
+140290.0,53,11,36,81,3
+140291.0,57,9,34,82,3
+140292.0,47,17,36,76,2
+140294.0,68,3,29,88,4
+140300.0,67,9,24,Not Available,Not Available
+140304.0,62,10,28,83,3
+140308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141301.0,70,3,27,Not Available,Not Available
+141302.0,83,3,14,93,5
+141303.0,81,0,19,Not Available,Not Available
+141304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141305.0,71,5,24,89,5
+141306.0,74,0,26,Not Available,Not Available
+141307.0,62,6,32,Not Available,Not Available
+141308.0,69,6,25,Not Available,Not Available
+141309.0,82,6,12,Not Available,Not Available
+141310.0,80,4,16,92,5
+141311.0,67,4,29,Not Available,Not Available
+141312.0,63,0,37,Not Available,Not Available
+141313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141315.0,58,9,33,83,3
+141316.0,66,3,31,87,4
+141317.0,68,4,28,89,5
+141318.0,74,8,18,Not Available,Not Available
+141319.0,59,10,31,82,3
+141320.0,49,13,38,78,2
+141321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141322.0,60,7,33,85,4
+141323.0,74,0,26,Not Available,Not Available
+141324.0,78,3,19,Not Available,Not Available
+141325.0,86,0,14,Not Available,Not Available
+141326.0,72,1,27,Not Available,Not Available
+141327.0,71,2,27,89,5
+141328.0,66,4,30,Not Available,Not Available
+141329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141330.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141331.0,65,5,30,Not Available,Not Available
+141332.0,64,0,36,Not Available,Not Available
+141333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141334.0,76,2,22,Not Available,Not Available
+141335.0,73,3,24,Not Available,Not Available
+141336.0,78,4,18,91,5
+141337.0,63,10,27,84,3
+141338.0,73,0,27,Not Available,Not Available
+141339.0,73,2,25,Not Available,Not Available
+141340.0,78,4,18,Not Available,Not Available
+141341.0,77,2,21,Not Available,Not Available
+141342.0,68,5,27,Not Available,Not Available
+141343.0,65,5,30,86,4
+141344.0,64,9,27,Not Available,Not Available
+141345.0,71,2,27,Not Available,Not Available
+141346.0,68,7,25,Not Available,Not Available
+141347.0,61,7,32,Not Available,Not Available
+141348.0,59,6,35,84,3
+141349.0,55,12,33,Not Available,Not Available
+141350.0,68,6,26,87,4
+141351.0,55,13,32,80,2
+141352.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141353.0,Not Available,Not Available,Not Available,Not Available,Not Available
+141354.0,Not Available,Not Available,Not Available,Not Available,Not Available
+143300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+143301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+143302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+150001.0,55,9,36,82,3
+150002.0,52,16,32,78,2
+150005.0,59,6,35,84,3
+150006.0,64,7,29,85,4
+150007.0,65,5,30,87,4
+150008.0,49,17,34,76,2
+150009.0,56,12,32,81,3
+150010.0,58,9,33,83,3
+150011.0,58,9,33,82,3
+150012.0,54,11,35,80,2
+150015.0,63,7,30,85,4
+150017.0,51,13,36,78,2
+150018.0,55,12,33,80,2
+150021.0,63,5,32,87,4
+150022.0,70,6,24,88,4
+150023.0,57,11,32,81,3
+150024.0,61,10,29,83,3
+150026.0,62,6,32,85,4
+150030.0,61,8,31,83,3
+150034.0,58,11,31,82,3
+150035.0,51,13,36,78,2
+150037.0,64,4,32,87,4
+150042.0,66,7,27,86,4
+150044.0,56,11,33,81,3
+150045.0,55,8,37,83,3
+150046.0,50,13,37,78,2
+150047.0,69,7,24,87,4
+150048.0,54,9,37,81,3
+150051.0,56,11,33,81,3
+150056.0,52,13,35,79,2
+150057.0,59,6,35,84,3
+150058.0,44,20,36,73,1
+150059.0,61,6,33,86,4
+150061.0,62,11,27,83,3
+150065.0,57,9,34,83,3
+150069.0,63,7,30,85,4
+150072.0,59,8,33,84,3
+150074.0,65,5,30,86,4
+150075.0,63,6,31,85,4
+150076.0,58,10,32,82,3
+150082.0,62,8,30,85,4
+150084.0,53,12,35,80,2
+150086.0,66,6,28,87,4
+150088.0,52,10,38,81,3
+150089.0,57,8,35,83,3
+150090.0,54,11,35,80,2
+150091.0,63,4,33,87,4
+150097.0,65,6,29,86,4
+150100.0,60,8,32,84,3
+150101.0,62,5,33,86,4
+150102.0,69,6,25,Not Available,Not Available
+150104.0,55,8,37,82,3
+150109.0,61,7,32,85,4
+150112.0,45,17,38,76,2
+150113.0,55,10,35,81,3
+150115.0,70,3,27,89,5
+150125.0,57,11,32,81,3
+150126.0,56,12,32,80,2
+150128.0,60,9,31,83,3
+150133.0,53,7,40,82,3
+150146.0,63,9,28,86,4
+150149.0,67,8,25,86,4
+150150.0,56,11,33,81,3
+150153.0,55,11,34,81,3
+150157.0,52,11,37,80,2
+150158.0,52,10,38,80,2
+150160.0,80,3,17,92,5
+150161.0,52,15,33,78,2
+150162.0,47,14,39,77,2
+150165.0,67,5,28,87,4
+150166.0,75,2,23,91,5
+150167.0,67,7,26,87,4
+150168.0,67,6,27,86,4
+150169.0,57,9,34,82,3
+150172.0,79,3,18,Not Available,Not Available
+150173.0,55,11,34,80,2
+150177.0,90,0,10,Not Available,Not Available
+150179.0,Not Available,Not Available,Not Available,Not Available,Not Available
+150181.0,63,3,34,87,4
+150183.0,68,5,27,88,4
+150191.0,Not Available,Not Available,Not Available,Not Available,Not Available
+150193.0,78,5,17,91,5
+151300.0,72,4,24,89,5
+151301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151304.0,73,2,25,Not Available,Not Available
+151305.0,70,12,18,Not Available,Not Available
+151306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151310.0,75,2,23,92,5
+151311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151313.0,65,3,32,Not Available,Not Available
+151314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151315.0,65,3,32,87,4
+151316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151317.0,62,5,33,85,4
+151318.0,58,12,30,81,3
+151319.0,51,8,41,Not Available,Not Available
+151320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151322.0,72,6,22,90,5
+151323.0,77,1,22,93,5
+151324.0,66,3,31,Not Available,Not Available
+151325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151326.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151327.0,73,6,21,Not Available,Not Available
+151328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+151329.0,62,7,31,84,3
+151330.0,63,5,32,86,4
+151331.0,62,7,31,85,4
+151332.0,65,8,27,85,4
+151333.0,56,8,36,Not Available,Not Available
+151334.0,57,5,38,Not Available,Not Available
+160001.0,63,4,33,86,4
+160005.0,Not Available,Not Available,Not Available,Not Available,Not Available
+160013.0,45,10,45,78,2
+160016.0,50,14,36,78,2
+160028.0,63,6,31,85,4
+160029.0,62,8,30,85,4
+160030.0,69,4,27,88,4
+160032.0,55,13,32,80,2
+160033.0,55,12,33,81,3
+160040.0,78,2,20,92,5
+160045.0,58,8,34,83,3
+160047.0,60,7,33,84,3
+160057.0,52,10,38,80,2
+160058.0,44,20,36,73,1
+160064.0,53,10,37,81,3
+160067.0,56,9,35,82,3
+160069.0,55,10,35,81,3
+160079.0,61,9,30,84,3
+160080.0,55,7,38,82,3
+160082.0,57,8,35,83,3
+160083.0,54,12,34,80,2
+160089.0,52,18,30,76,2
+160101.0,67,7,26,86,4
+160104.0,65,7,28,86,4
+160110.0,61,8,31,84,3
+160112.0,70,5,25,88,4
+160117.0,59,8,33,83,3
+160124.0,65,6,29,86,4
+160146.0,46,14,40,76,2
+160147.0,65,5,30,86,4
+160153.0,52,14,34,78,2
+161300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161301.0,83,2,15,94,5
+161302.0,72,4,24,89,5
+161303.0,72,6,22,Not Available,Not Available
+161304.0,87,4,9,Not Available,Not Available
+161305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161306.0,75,0,25,91,5
+161307.0,71,0,29,Not Available,Not Available
+161308.0,90,0,10,Not Available,Not Available
+161309.0,74,2,24,Not Available,Not Available
+161310.0,78,2,20,Not Available,Not Available
+161311.0,78,0,22,Not Available,Not Available
+161312.0,72,5,23,Not Available,Not Available
+161313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161314.0,70,6,24,Not Available,Not Available
+161315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161316.0,72,2,26,Not Available,Not Available
+161317.0,70,5,25,88,4
+161318.0,66,3,31,Not Available,Not Available
+161319.0,66,0,34,Not Available,Not Available
+161320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161323.0,62,6,32,Not Available,Not Available
+161324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161325.0,58,10,32,Not Available,Not Available
+161326.0,85,1,14,Not Available,Not Available
+161327.0,82,0,18,Not Available,Not Available
+161328.0,54,9,37,Not Available,Not Available
+161329.0,85,0,15,Not Available,Not Available
+161330.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161331.0,70,4,26,Not Available,Not Available
+161332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161334.0,82,2,16,Not Available,Not Available
+161335.0,66,5,29,Not Available,Not Available
+161336.0,81,2,17,Not Available,Not Available
+161337.0,88,4,8,Not Available,Not Available
+161338.0,61,2,37,Not Available,Not Available
+161339.0,74,4,22,90,5
+161340.0,87,0,13,Not Available,Not Available
+161341.0,64,3,33,Not Available,Not Available
+161342.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161343.0,72,4,24,89,5
+161344.0,68,4,28,Not Available,Not Available
+161345.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161346.0,80,4,16,92,5
+161347.0,63,8,29,Not Available,Not Available
+161348.0,80,0,20,Not Available,Not Available
+161349.0,68,2,30,90,5
+161350.0,59,4,37,Not Available,Not Available
+161351.0,64,2,34,Not Available,Not Available
+161352.0,74,6,20,Not Available,Not Available
+161353.0,58,8,34,83,3
+161354.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161355.0,71,5,24,Not Available,Not Available
+161356.0,68,4,28,Not Available,Not Available
+161357.0,66,4,30,Not Available,Not Available
+161358.0,80,2,18,Not Available,Not Available
+161359.0,54,10,36,Not Available,Not Available
+161360.0,75,4,21,90,5
+161361.0,65,3,32,Not Available,Not Available
+161362.0,61,8,31,84,3
+161363.0,59,8,33,Not Available,Not Available
+161364.0,67,2,31,88,4
+161365.0,69,5,26,88,4
+161366.0,69,9,22,Not Available,Not Available
+161367.0,60,7,33,84,3
+161368.0,78,0,22,92,5
+161369.0,69,3,28,89,5
+161370.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161371.0,68,4,28,88,4
+161372.0,68,3,29,Not Available,Not Available
+161373.0,74,7,19,Not Available,Not Available
+161374.0,63,5,32,87,4
+161375.0,69,5,26,88,4
+161376.0,64,4,32,87,4
+161377.0,72,6,22,Not Available,Not Available
+161378.0,Not Available,Not Available,Not Available,Not Available,Not Available
+161379.0,66,5,29,87,4
+161380.0,66,7,27,Not Available,Not Available
+161381.0,61,15,24,Not Available,Not Available
+170006.0,62,7,31,85,4
+170009.0,65,8,27,86,4
+170012.0,57,8,35,82,3
+170013.0,62,8,30,85,4
+170014.0,61,9,30,83,3
+170016.0,51,11,38,80,2
+170017.0,70,7,23,Not Available,Not Available
+170020.0,49,15,36,77,2
+170023.0,65,4,31,87,4
+170027.0,74,2,24,91,5
+170040.0,65,8,27,85,4
+170049.0,63,7,30,85,4
+170068.0,54,10,36,81,3
+170074.0,64,7,29,85,4
+170086.0,64,6,30,86,4
+170103.0,64,7,29,85,4
+170104.0,64,8,28,85,4
+170105.0,63,6,31,86,4
+170109.0,71,2,27,90,5
+170110.0,Not Available,Not Available,Not Available,Not Available,Not Available
+170120.0,61,8,31,84,3
+170122.0,56,9,35,82,3
+170123.0,55,11,34,80,2
+170137.0,64,6,30,86,4
+170142.0,66,6,28,87,4
+170146.0,61,10,29,84,3
+170175.0,59,10,31,82,3
+170176.0,63,9,28,84,3
+170182.0,65,6,29,86,4
+170183.0,83,1,16,94,5
+170185.0,65,5,30,86,4
+170186.0,61,5,34,85,4
+170187.0,69,5,26,88,4
+170188.0,91,1,8,96,5
+170190.0,83,0,17,95,5
+170191.0,58,8,34,83,3
+170194.0,83,0,17,Not Available,Not Available
+170196.0,76,1,23,93,5
+170197.0,65,6,29,86,4
+170198.0,81,2,17,Not Available,Not Available
+170199.0,89,3,8,Not Available,Not Available
+170200.0,61,7,32,85,4
+170203.0,83,3,14,93,5
+170204.0,78,3,19,92,5
+171300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171311.0,68,4,28,Not Available,Not Available
+171312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171313.0,64,6,30,Not Available,Not Available
+171314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171315.0,72,0,28,Not Available,Not Available
+171316.0,64,7,29,Not Available,Not Available
+171317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171318.0,54,4,42,Not Available,Not Available
+171319.0,74,0,26,Not Available,Not Available
+171321.0,83,2,15,Not Available,Not Available
+171322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171323.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171326.0,55,3,42,Not Available,Not Available
+171327.0,83,1,16,Not Available,Not Available
+171328.0,57,9,34,Not Available,Not Available
+171329.0,70,0,30,Not Available,Not Available
+171330.0,81,2,17,Not Available,Not Available
+171331.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171333.0,67,4,29,87,4
+171334.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171335.0,71,1,28,Not Available,Not Available
+171336.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171337.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171338.0,77,2,21,Not Available,Not Available
+171339.0,70,8,22,Not Available,Not Available
+171340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171341.0,59,10,31,Not Available,Not Available
+171342.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171343.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171344.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171345.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171346.0,72,0,28,Not Available,Not Available
+171347.0,79,0,21,Not Available,Not Available
+171348.0,81,6,13,Not Available,Not Available
+171349.0,60,5,35,Not Available,Not Available
+171350.0,75,1,24,Not Available,Not Available
+171351.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171352.0,61,8,31,Not Available,Not Available
+171353.0,73,4,23,Not Available,Not Available
+171354.0,70,6,24,Not Available,Not Available
+171355.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171356.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171357.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171358.0,73,8,19,Not Available,Not Available
+171359.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171360.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171361.0,67,1,32,89,5
+171362.0,57,6,37,83,3
+171363.0,62,5,33,85,4
+171364.0,72,3,25,Not Available,Not Available
+171365.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171367.0,74,6,20,Not Available,Not Available
+171368.0,Not Available,Not Available,Not Available,Not Available,Not Available
+171369.0,73,3,24,Not Available,Not Available
+171370.0,58,7,35,Not Available,Not Available
+171371.0,73,1,26,91,5
+171372.0,53,8,39,Not Available,Not Available
+171373.0,80,0,20,Not Available,Not Available
+171374.0,61,8,31,Not Available,Not Available
+171375.0,70,3,27,88,4
+171376.0,59,11,30,Not Available,Not Available
+171377.0,75,2,23,91,5
+171378.0,77,2,21,Not Available,Not Available
+171379.0,76,0,24,Not Available,Not Available
+171380.0,58,8,34,83,3
+171381.0,74,10,16,Not Available,Not Available
+171382.0,68,4,28,88,4
+171383.0,54,7,39,82,3
+171384.0,61,2,37,86,4
+171385.0,71,5,24,Not Available,Not Available
+173300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+180001.0,57,9,34,82,3
+180002.0,56,9,35,83,3
+180004.0,73,6,21,89,5
+180005.0,57,11,32,81,3
+180009.0,66,6,28,86,4
+180010.0,56,11,33,81,3
+180011.0,69,5,26,88,4
+180012.0,55,11,34,80,2
+180013.0,56,9,35,82,3
+180016.0,62,3,35,88,4
+180017.0,68,5,27,87,4
+180018.0,59,10,31,82,3
+180019.0,61,8,31,84,3
+180020.0,64,10,26,85,4
+180024.0,73,6,21,88,4
+180025.0,59,10,31,82,3
+180027.0,62,6,32,85,4
+180029.0,60,10,30,83,3
+180035.0,63,6,31,85,4
+180038.0,67,6,27,86,4
+180040.0,55,12,33,81,3
+180043.0,64,6,30,86,4
+180044.0,52,16,32,77,2
+180045.0,66,6,28,86,4
+180046.0,70,2,28,Not Available,Not Available
+180048.0,62,8,30,85,4
+180049.0,61,8,31,83,3
+180050.0,63,9,28,84,3
+180051.0,59,12,29,81,3
+180056.0,60,8,32,84,3
+180064.0,72,5,23,89,5
+180066.0,77,5,18,Not Available,Not Available
+180067.0,63,8,29,84,3
+180069.0,61,9,30,84,3
+180070.0,59,12,29,82,3
+180078.0,69,2,29,91,5
+180079.0,73,4,23,90,5
+180080.0,56,10,34,81,3
+180087.0,62,8,30,85,4
+180088.0,60,12,28,82,3
+180092.0,64,9,27,85,4
+180093.0,60,9,31,84,3
+180101.0,62,8,30,84,3
+180102.0,54,12,34,79,2
+180103.0,62,7,31,85,4
+180104.0,68,5,27,87,4
+180105.0,64,2,34,87,4
+180115.0,79,4,17,91,5
+180116.0,61,10,29,83,3
+180124.0,60,9,31,83,3
+180127.0,52,13,35,79,2
+180128.0,73,5,22,89,5
+180130.0,56,10,34,81,3
+180132.0,53,13,34,79,2
+180138.0,67,7,26,87,4
+180139.0,65,9,26,84,3
+180141.0,46,18,36,75,2
+180143.0,68,7,25,87,4
+180149.0,86,0,14,Not Available,Not Available
+180154.0,Not Available,Not Available,Not Available,Not Available,Not Available
+180155.0,Not Available,Not Available,Not Available,Not Available,Not Available
+180156.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181301.0,71,11,18,Not Available,Not Available
+181302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181305.0,64,8,28,Not Available,Not Available
+181306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181307.0,79,5,16,Not Available,Not Available
+181308.0,63,2,35,Not Available,Not Available
+181309.0,61,10,29,Not Available,Not Available
+181310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181315.0,57,8,35,83,3
+181316.0,74,3,23,Not Available,Not Available
+181317.0,61,4,35,Not Available,Not Available
+181318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181319.0,68,7,25,Not Available,Not Available
+181320.0,51,6,43,Not Available,Not Available
+181321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181323.0,68,2,30,Not Available,Not Available
+181324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+181327.0,63,4,33,Not Available,Not Available
+181328.0,62,5,33,Not Available,Not Available
+181329.0,75,3,22,Not Available,Not Available
+181330.0,71,8,21,Not Available,Not Available
+181331.0,79,8,13,Not Available,Not Available
+181332.0,78,3,19,92,5
+181333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+190002.0,69,8,23,86,4
+190004.0,70,7,23,88,4
+190005.0,71,4,25,90,5
+190006.0,69,6,25,87,4
+190007.0,68,7,25,87,4
+190008.0,66,7,27,86,4
+190011.0,69,7,24,86,4
+190013.0,70,4,26,88,4
+190014.0,63,9,28,85,4
+190015.0,72,5,23,88,4
+190017.0,71,7,22,88,4
+190019.0,62,8,30,84,3
+190020.0,70,5,25,88,4
+190025.0,81,0,19,Not Available,Not Available
+190026.0,63,10,27,84,3
+190027.0,60,12,28,81,3
+190034.0,76,3,21,91,5
+190036.0,66,8,26,85,4
+190039.0,66,8,26,86,4
+190040.0,60,12,28,82,3
+190041.0,66,6,28,86,4
+190044.0,74,3,23,90,5
+190045.0,70,5,25,88,4
+190046.0,66,6,28,87,4
+190050.0,66,7,27,86,4
+190053.0,71,6,23,87,4
+190054.0,63,10,27,84,3
+190060.0,67,6,27,86,4
+190064.0,71,6,23,88,4
+190065.0,68,7,25,86,4
+190079.0,81,2,17,Not Available,Not Available
+190086.0,59,12,29,81,3
+190088.0,81,3,16,Not Available,Not Available
+190090.0,83,2,15,Not Available,Not Available
+190098.0,60,12,28,81,3
+190099.0,69,10,21,Not Available,Not Available
+190102.0,71,8,21,87,4
+190106.0,72,8,20,Not Available,Not Available
+190111.0,65,8,27,86,4
+190114.0,66,6,28,87,4
+190116.0,76,3,21,Not Available,Not Available
+190118.0,69,15,16,Not Available,Not Available
+190125.0,65,8,27,85,4
+190128.0,71,7,22,87,4
+190133.0,75,0,25,Not Available,Not Available
+190140.0,71,3,26,89,5
+190144.0,63,10,27,84,3
+190145.0,64,5,31,Not Available,Not Available
+190151.0,Not Available,Not Available,Not Available,Not Available,Not Available
+190160.0,67,9,24,85,4
+190164.0,67,5,28,87,4
+190167.0,71,2,27,91,5
+190176.0,62,10,28,84,3
+190183.0,64,13,23,83,3
+190184.0,94,1,5,98,5
+190190.0,77,0,23,Not Available,Not Available
+190201.0,69,6,25,87,4
+190202.0,58,9,33,82,3
+190208.0,78,1,21,Not Available,Not Available
+190218.0,84,0,16,Not Available,Not Available
+190241.0,85,1,14,Not Available,Not Available
+190245.0,84,2,14,Not Available,Not Available
+190251.0,91,0,9,97,5
+190255.0,89,1,10,Not Available,Not Available
+190256.0,88,1,11,Not Available,Not Available
+190259.0,87,3,10,95,5
+190266.0,89,2,9,95,5
+190267.0,84,4,12,93,5
+190270.0,89,1,10,96,5
+190274.0,61,10,29,83,3
+190278.0,85,2,13,94,5
+190298.0,89,1,10,96,5
+190300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+190302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+190303.0,90,2,8,96,5
+190307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+190308.0,58,8,34,82,3
+190312.0,71,2,27,90,5
+190313.0,77,2,21,93,5
+190316.0,69,4,27,Not Available,Not Available
+190317.0,58,14,28,80,2
+190318.0,70,9,21,87,4
+191300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191301.0,85,0,15,Not Available,Not Available
+191302.0,74,2,24,Not Available,Not Available
+191304.0,64,3,33,Not Available,Not Available
+191305.0,76,4,20,Not Available,Not Available
+191306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191310.0,68,15,17,Not Available,Not Available
+191311.0,78,3,19,Not Available,Not Available
+191312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191315.0,70,3,27,Not Available,Not Available
+191316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191317.0,73,5,22,Not Available,Not Available
+191318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191321.0,83,0,17,Not Available,Not Available
+191322.0,82,4,14,Not Available,Not Available
+191323.0,71,9,20,Not Available,Not Available
+191324.0,70,8,22,87,4
+191325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+191326.0,78,3,19,Not Available,Not Available
+191327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+193300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+200001.0,49,12,39,78,2
+200008.0,71,6,23,88,4
+200009.0,44,20,36,73,1
+200018.0,51,16,33,78,2
+200019.0,37,23,40,69,1
+200020.0,68,5,27,87,4
+200021.0,51,15,34,77,2
+200024.0,47,21,32,73,1
+200031.0,57,8,35,82,3
+200033.0,43,21,36,72,1
+200034.0,50,12,38,79,2
+200037.0,50,14,36,78,2
+200039.0,62,9,29,84,3
+200041.0,47,11,42,78,2
+200050.0,46,18,36,74,1
+200052.0,58,3,39,85,4
+200063.0,60,11,29,83,3
+201300.0,54,13,33,Not Available,Not Available
+201301.0,54,18,28,Not Available,Not Available
+201302.0,64,8,28,85,4
+201303.0,71,2,27,Not Available,Not Available
+201304.0,61,10,29,84,3
+201305.0,68,3,29,Not Available,Not Available
+201306.0,65,6,29,Not Available,Not Available
+201307.0,73,1,26,91,5
+201308.0,48,17,35,Not Available,Not Available
+201309.0,56,9,35,81,3
+201310.0,53,15,32,78,2
+201311.0,58,10,32,Not Available,Not Available
+201312.0,49,14,37,78,2
+201313.0,55,10,35,81,3
+201314.0,57,8,35,83,3
+201315.0,63,5,32,86,4
+210001.0,50,11,39,80,2
+210002.0,57,13,30,80,2
+210003.0,65,9,26,84,3
+210004.0,58,8,34,84,3
+210005.0,60,8,32,84,3
+210008.0,63,6,31,86,4
+210009.0,66,6,28,87,4
+210011.0,54,12,34,81,3
+210012.0,50,17,33,76,2
+210015.0,50,12,38,78,2
+210016.0,64,8,28,85,4
+210017.0,63,6,31,86,4
+210018.0,52,13,35,79,2
+210019.0,48,17,35,76,2
+210022.0,62,9,29,84,3
+210023.0,58,10,32,82,3
+210024.0,58,13,29,80,2
+210027.0,59,10,31,82,3
+210028.0,59,14,27,81,3
+210029.0,49,18,33,75,2
+210030.0,62,6,32,Not Available,Not Available
+210032.0,51,14,35,78,2
+210033.0,45,17,38,75,2
+210034.0,50,17,33,76,2
+210035.0,56,13,31,81,3
+210037.0,44,22,34,72,1
+210038.0,64,9,27,85,4
+210039.0,73,2,25,90,5
+210040.0,61,11,28,82,3
+210043.0,62,7,31,85,4
+210044.0,54,12,34,79,2
+210048.0,57,12,31,81,3
+210049.0,45,15,40,76,2
+210051.0,57,15,28,80,2
+210056.0,50,17,33,76,2
+210057.0,58,10,32,82,3
+210058.0,Not Available,Not Available,Not Available,Not Available,Not Available
+210060.0,55,13,32,80,2
+210061.0,53,11,36,80,2
+210062.0,44,28,28,69,1
+210063.0,65,7,28,86,4
+210064.0,Not Available,Not Available,Not Available,Not Available,Not Available
+210065.0,52,13,35,80,2
+213300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+213301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+220001.0,50,15,35,77,2
+220002.0,57,10,33,82,3
+220008.0,45,16,39,75,2
+220010.0,42,22,36,71,1
+220011.0,55,16,29,78,2
+220012.0,41,20,39,73,1
+220015.0,52,11,37,80,2
+220016.0,45,19,36,73,1
+220017.0,63,9,28,83,3
+220019.0,44,19,37,73,1
+220020.0,62,11,27,83,3
+220024.0,55,12,33,80,2
+220029.0,54,12,34,80,2
+220030.0,45,16,39,75,2
+220031.0,53,17,30,77,2
+220033.0,42,21,37,71,1
+220035.0,46,19,35,74,1
+220036.0,45,20,35,73,1
+220046.0,37,21,42,70,1
+220049.0,44,19,37,73,1
+220052.0,Not Available,Not Available,Not Available,Not Available,Not Available
+220060.0,46,20,34,73,1
+220062.0,Not Available,Not Available,Not Available,Not Available,Not Available
+220063.0,51,14,35,78,2
+220065.0,49,16,35,76,2
+220066.0,48,16,36,77,2
+220070.0,44,16,40,74,1
+220071.0,44,18,38,74,1
+220073.0,39,24,37,70,1
+220074.0,48,14,38,78,2
+220075.0,45,15,40,76,2
+220077.0,44,22,34,72,1
+220080.0,48,19,33,74,1
+220083.0,47,16,37,75,2
+220084.0,48,17,35,76,2
+220086.0,50,16,34,76,2
+220088.0,60,9,31,83,3
+220090.0,54,9,37,81,3
+220095.0,55,11,34,81,3
+220098.0,52,13,35,79,2
+220100.0,46,18,36,74,1
+220101.0,42,24,34,71,1
+220105.0,49,19,32,75,2
+220108.0,46,19,35,74,1
+220110.0,48,16,36,76,2
+220111.0,42,25,33,70,1
+220116.0,51,16,33,77,2
+220119.0,54,13,33,79,2
+220126.0,Not Available,Not Available,Not Available,Not Available,Not Available
+220135.0,46,17,37,75,2
+220163.0,43,20,37,72,1
+220171.0,50,13,37,78,2
+220175.0,39,24,37,69,1
+220176.0,36,28,36,66,1
+220177.0,72,2,26,Not Available,Not Available
+221300.0,73,3,24,90,5
+221302.0,62,9,29,84,3
+221303.0,68,10,22,Not Available,Not Available
+223300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+223302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+223303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+223304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230002.0,54,11,35,81,3
+230003.0,72,3,25,90,5
+230005.0,64,7,29,85,4
+230013.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230015.0,62,7,31,84,3
+230017.0,53,11,36,80,2
+230019.0,55,14,31,80,2
+230020.0,46,23,31,72,1
+230021.0,55,11,34,81,3
+230022.0,59,8,33,83,3
+230024.0,55,21,24,76,2
+230029.0,51,14,35,78,2
+230030.0,59,9,32,84,3
+230031.0,52,14,34,79,2
+230035.0,61,8,31,84,3
+230036.0,69,2,29,89,5
+230037.0,60,10,30,83,3
+230038.0,56,11,33,81,3
+230041.0,48,15,37,77,2
+230046.0,48,17,35,75,2
+230047.0,46,19,35,74,1
+230053.0,55,13,32,80,2
+230054.0,56,10,34,82,3
+230055.0,55,11,34,81,3
+230058.0,57,10,33,81,3
+230059.0,60,5,35,85,4
+230066.0,50,14,36,78,2
+230069.0,59,7,34,83,3
+230070.0,42,21,37,72,1
+230071.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230072.0,65,6,29,87,4
+230075.0,53,11,36,80,2
+230077.0,47,18,35,75,2
+230078.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230080.0,60,8,32,84,3
+230081.0,62,6,32,85,4
+230085.0,75,10,15,Not Available,Not Available
+230089.0,61,11,28,83,3
+230092.0,49,13,38,78,2
+230093.0,58,8,34,83,3
+230095.0,65,8,27,86,4
+230097.0,46,16,38,75,2
+230099.0,55,11,34,80,2
+230100.0,63,7,30,86,4
+230104.0,50,22,28,74,1
+230105.0,59,8,33,83,3
+230108.0,61,7,32,84,3
+230110.0,59,7,34,84,3
+230117.0,53,13,34,80,2
+230121.0,52,14,34,78,2
+230130.0,44,20,36,73,1
+230132.0,52,16,32,77,2
+230133.0,42,18,40,73,1
+230141.0,42,21,37,72,1
+230142.0,45,19,36,73,1
+230144.0,85,0,15,Not Available,Not Available
+230146.0,41,22,37,71,1
+230151.0,46,22,32,73,1
+230156.0,57,10,33,82,3
+230165.0,48,14,38,77,2
+230167.0,55,11,34,80,2
+230174.0,69,6,25,88,4
+230176.0,53,11,36,80,2
+230180.0,62,7,31,86,4
+230193.0,35,25,40,67,1
+230195.0,47,21,32,74,1
+230197.0,50,12,38,79,2
+230207.0,47,18,35,75,2
+230208.0,73,2,25,91,5
+230216.0,59,10,31,82,3
+230217.0,64,6,30,85,4
+230222.0,55,10,35,82,3
+230227.0,39,23,38,70,1
+230230.0,51,14,35,79,2
+230236.0,63,5,32,87,4
+230239.0,53,9,38,82,3
+230241.0,71,2,27,90,5
+230244.0,54,17,29,79,2
+230254.0,56,11,33,82,3
+230259.0,59,10,31,82,3
+230264.0,75,2,23,Not Available,Not Available
+230269.0,49,18,33,76,2
+230270.0,46,18,36,74,1
+230273.0,50,27,23,72,1
+230275.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230277.0,51,14,35,78,2
+230279.0,Not Available,Not Available,Not Available,Not Available,Not Available
+230297.0,67,5,28,87,4
+230301.0,67,6,27,Not Available,Not Available
+230302.0,64,7,29,85,4
+230303.0,55,10,35,81,3
+231300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231303.0,68,5,27,Not Available,Not Available
+231304.0,65,9,26,Not Available,Not Available
+231305.0,76,1,23,93,5
+231306.0,70,3,27,Not Available,Not Available
+231307.0,69,5,26,Not Available,Not Available
+231308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231310.0,74,5,21,Not Available,Not Available
+231311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231315.0,70,11,19,Not Available,Not Available
+231316.0,77,2,21,92,5
+231317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231318.0,74,4,22,Not Available,Not Available
+231319.0,51,13,36,Not Available,Not Available
+231320.0,65,3,32,87,4
+231321.0,62,9,29,84,3
+231322.0,68,7,25,86,4
+231323.0,85,4,11,Not Available,Not Available
+231324.0,72,3,25,Not Available,Not Available
+231325.0,77,2,21,93,5
+231326.0,55,11,34,81,3
+231327.0,66,6,28,88,4
+231328.0,77,2,21,Not Available,Not Available
+231329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+231330.0,70,6,24,Not Available,Not Available
+231331.0,71,4,25,90,5
+231332.0,70,2,28,89,5
+231333.0,59,6,35,85,4
+231337.0,66,7,27,86,4
+231338.0,73,5,22,89,5
+231339.0,56,10,34,81,3
+231340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+233300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+240001.0,53,12,35,80,2
+240002.0,50,16,34,77,2
+240004.0,50,16,34,77,2
+240006.0,72,5,23,89,5
+240010.0,69,4,27,88,4
+240014.0,70,4,26,88,4
+240018.0,60,8,32,83,3
+240019.0,58,9,33,82,3
+240020.0,63,7,30,85,4
+240022.0,63,8,29,85,4
+240030.0,58,10,32,82,3
+240036.0,63,6,31,85,4
+240038.0,54,13,33,79,2
+240040.0,57,8,35,83,3
+240043.0,68,4,28,88,4
+240044.0,59,10,31,82,3
+240047.0,51,12,37,79,2
+240050.0,58,7,35,83,3
+240052.0,77,4,19,91,5
+240053.0,60,7,33,84,3
+240056.0,65,7,28,86,4
+240057.0,59,10,31,82,3
+240064.0,60,9,31,84,3
+240066.0,65,6,29,86,4
+240069.0,68,5,27,88,4
+240071.0,67,5,28,87,4
+240075.0,62,6,32,85,4
+240076.0,66,5,29,87,4
+240078.0,61,7,32,84,3
+240080.0,51,14,35,79,2
+240084.0,63,5,32,86,4
+240088.0,65,5,30,86,4
+240093.0,59,8,33,83,3
+240100.0,53,12,35,80,2
+240101.0,69,6,25,87,4
+240104.0,65,6,29,86,4
+240106.0,57,13,30,81,3
+240115.0,55,10,35,81,3
+240141.0,58,9,33,82,3
+240166.0,68,6,26,87,4
+240187.0,83,2,15,93,5
+240206.0,Not Available,Not Available,Not Available,Not Available,Not Available
+240207.0,52,12,36,79,2
+240210.0,41,17,42,74,1
+240213.0,52,15,33,78,2
+240214.0,72,5,23,88,4
+241300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241301.0,79,0,21,Not Available,Not Available
+241302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241305.0,84,2,14,94,5
+241306.0,73,3,24,Not Available,Not Available
+241308.0,74,3,23,Not Available,Not Available
+241309.0,73,1,26,Not Available,Not Available
+241311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241312.0,67,5,28,Not Available,Not Available
+241313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241314.0,82,3,15,Not Available,Not Available
+241315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241316.0,75,7,18,Not Available,Not Available
+241317.0,83,0,17,Not Available,Not Available
+241318.0,85,7,8,Not Available,Not Available
+241319.0,83,0,17,Not Available,Not Available
+241320.0,78,4,18,91,5
+241321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241322.0,66,8,26,Not Available,Not Available
+241323.0,80,3,17,Not Available,Not Available
+241325.0,82,2,16,93,5
+241326.0,73,3,24,Not Available,Not Available
+241327.0,81,2,17,Not Available,Not Available
+241328.0,57,6,37,Not Available,Not Available
+241329.0,64,9,27,84,3
+241330.0,81,1,18,Not Available,Not Available
+241332.0,71,3,26,Not Available,Not Available
+241333.0,85,1,14,Not Available,Not Available
+241334.0,80,3,17,92,5
+241335.0,72,7,21,Not Available,Not Available
+241336.0,91,0,9,Not Available,Not Available
+241337.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241338.0,75,1,24,Not Available,Not Available
+241339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241340.0,66,4,30,Not Available,Not Available
+241341.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241342.0,79,5,16,Not Available,Not Available
+241343.0,65,1,34,Not Available,Not Available
+241344.0,68,6,26,Not Available,Not Available
+241345.0,75,3,22,Not Available,Not Available
+241346.0,86,1,13,Not Available,Not Available
+241347.0,69,4,27,Not Available,Not Available
+241348.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241349.0,74,1,25,Not Available,Not Available
+241350.0,77,3,20,91,5
+241351.0,80,2,18,Not Available,Not Available
+241353.0,69,5,26,87,4
+241354.0,73,7,20,88,4
+241355.0,62,5,33,85,4
+241356.0,63,3,34,Not Available,Not Available
+241357.0,68,6,26,Not Available,Not Available
+241358.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241359.0,70,5,25,88,4
+241360.0,64,2,34,Not Available,Not Available
+241361.0,65,5,30,86,4
+241362.0,72,5,23,89,5
+241363.0,78,3,19,92,5
+241364.0,69,2,29,89,5
+241365.0,56,3,41,Not Available,Not Available
+241366.0,74,3,23,90,5
+241367.0,73,3,24,91,5
+241368.0,77,2,21,Not Available,Not Available
+241369.0,64,8,28,85,4
+241370.0,70,4,26,88,4
+241371.0,58,9,33,Not Available,Not Available
+241372.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241373.0,76,2,22,91,5
+241374.0,83,3,14,Not Available,Not Available
+241375.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241376.0,79,3,18,92,5
+241377.0,72,3,25,Not Available,Not Available
+241378.0,68,4,28,88,4
+241379.0,Not Available,Not Available,Not Available,Not Available,Not Available
+241380.0,78,3,19,92,5
+241381.0,60,3,37,85,4
+243300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+243302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250001.0,66,10,24,85,4
+250002.0,84,3,13,Not Available,Not Available
+250004.0,65,8,27,85,4
+250006.0,71,4,25,89,5
+250007.0,59,11,30,81,3
+250009.0,66,8,26,86,4
+250017.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250018.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250019.0,62,8,30,84,3
+250020.0,73,6,21,Not Available,Not Available
+250025.0,77,3,20,91,5
+250027.0,75,0,25,Not Available,Not Available
+250031.0,66,11,23,84,3
+250034.0,71,6,23,88,4
+250036.0,63,8,29,85,4
+250038.0,83,2,15,94,5
+250040.0,66,6,28,86,4
+250042.0,66,8,26,87,4
+250043.0,81,4,15,Not Available,Not Available
+250044.0,89,2,9,96,5
+250048.0,70,6,24,87,4
+250049.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250050.0,61,6,33,85,4
+250057.0,67,5,28,88,4
+250058.0,63,9,28,85,4
+250061.0,80,0,20,Not Available,Not Available
+250067.0,70,7,23,Not Available,Not Available
+250069.0,65,6,29,86,4
+250072.0,64,12,24,83,3
+250077.0,65,10,25,Not Available,Not Available
+250078.0,68,7,25,87,4
+250081.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250082.0,69,7,24,88,4
+250084.0,70,7,23,87,4
+250085.0,74,5,21,Not Available,Not Available
+250093.0,69,7,24,87,4
+250094.0,71,6,23,88,4
+250095.0,73,2,25,Not Available,Not Available
+250096.0,69,8,23,86,4
+250097.0,66,6,28,87,4
+250099.0,83,7,10,Not Available,Not Available
+250100.0,77,4,19,90,5
+250102.0,71,6,23,88,4
+250104.0,68,8,24,87,4
+250117.0,67,4,29,Not Available,Not Available
+250123.0,65,8,27,84,3
+250124.0,76,5,19,Not Available,Not Available
+250127.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250134.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250136.0,67,7,26,86,4
+250138.0,67,12,21,84,3
+250141.0,59,10,31,83,3
+250151.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250152.0,Not Available,Not Available,Not Available,Not Available,Not Available
+250162.0,67,8,25,Not Available,Not Available
+250167.0,70,7,23,87,4
+250168.0,72,5,23,89,5
+250172.0,70,2,28,Not Available,Not Available
+251300.0,75,6,19,Not Available,Not Available
+251302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251304.0,83,2,15,Not Available,Not Available
+251305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251308.0,73,0,27,Not Available,Not Available
+251309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251312.0,60,2,38,Not Available,Not Available
+251313.0,76,3,21,Not Available,Not Available
+251314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251315.0,76,0,24,Not Available,Not Available
+251316.0,73,3,24,Not Available,Not Available
+251317.0,74,7,19,Not Available,Not Available
+251318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251322.0,67,7,26,Not Available,Not Available
+251323.0,72,0,28,Not Available,Not Available
+251324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251326.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251327.0,82,1,17,Not Available,Not Available
+251329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251330.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251331.0,71,0,29,Not Available,Not Available
+251333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251334.0,78,1,21,Not Available,Not Available
+251335.0,60,5,35,Not Available,Not Available
+251336.0,81,3,16,Not Available,Not Available
+251337.0,85,1,14,Not Available,Not Available
+251338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+251339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+260001.0,57,11,32,81,3
+260005.0,53,13,34,79,2
+260006.0,56,11,33,81,3
+260009.0,51,10,39,80,2
+260011.0,61,10,29,83,3
+260017.0,61,10,29,84,3
+260020.0,59,11,30,82,3
+260022.0,57,11,32,81,3
+260023.0,62,10,28,84,3
+260024.0,71,7,22,88,4
+260025.0,47,14,39,77,2
+260027.0,48,13,39,78,2
+260032.0,58,11,31,82,3
+260034.0,71,5,24,Not Available,Not Available
+260040.0,51,16,33,77,2
+260047.0,58,8,34,83,3
+260048.0,52,15,33,79,2
+260050.0,68,6,26,87,4
+260052.0,50,18,32,75,2
+260057.0,55,9,36,83,3
+260059.0,53,10,37,81,3
+260061.0,63,4,33,Not Available,Not Available
+260062.0,64,8,28,85,4
+260065.0,53,13,34,79,2
+260068.0,62,6,32,85,4
+260070.0,60,10,30,Not Available,Not Available
+260074.0,62,8,30,85,4
+260077.0,50,12,38,78,2
+260078.0,56,10,34,81,3
+260081.0,66,6,28,86,4
+260085.0,51,15,34,78,2
+260091.0,57,10,33,82,3
+260094.0,57,11,32,81,3
+260095.0,58,9,33,83,3
+260096.0,60,8,32,84,3
+260097.0,63,8,29,85,4
+260102.0,52,11,37,80,2
+260104.0,53,15,32,78,2
+260105.0,61,10,29,83,3
+260108.0,56,11,33,82,3
+260110.0,60,11,29,83,3
+260113.0,64,8,28,85,4
+260119.0,61,11,28,83,3
+260137.0,53,12,35,80,2
+260138.0,66,6,28,87,4
+260141.0,62,6,32,86,4
+260142.0,60,7,33,85,4
+260160.0,70,8,22,Not Available,Not Available
+260162.0,82,0,18,96,5
+260163.0,55,12,33,81,3
+260175.0,56,7,37,83,3
+260176.0,63,7,30,85,4
+260177.0,57,10,33,82,3
+260179.0,59,8,33,83,3
+260180.0,72,5,23,90,5
+260183.0,64,7,29,85,4
+260186.0,57,8,35,82,3
+260190.0,61,9,30,83,3
+260191.0,57,9,34,83,3
+260193.0,57,8,35,83,3
+260195.0,52,10,38,80,2
+260200.0,62,9,29,84,3
+260210.0,Not Available,Not Available,Not Available,Not Available,Not Available
+260214.0,53,12,35,79,2
+260216.0,64,7,29,85,4
+260219.0,57,10,33,83,3
+261301.0,78,6,16,Not Available,Not Available
+261302.0,57,10,33,Not Available,Not Available
+261303.0,67,4,29,Not Available,Not Available
+261305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+261306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+261307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+261308.0,64,7,29,Not Available,Not Available
+261309.0,71,7,22,Not Available,Not Available
+261310.0,60,11,29,Not Available,Not Available
+261311.0,68,6,26,87,4
+261312.0,70,6,24,Not Available,Not Available
+261313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+261314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+261316.0,72,5,23,89,5
+261317.0,67,5,28,Not Available,Not Available
+261318.0,54,15,31,Not Available,Not Available
+261319.0,68,7,25,87,4
+261320.0,56,10,34,82,3
+261321.0,64,4,32,87,4
+261322.0,72,10,18,Not Available,Not Available
+261323.0,84,0,16,Not Available,Not Available
+261324.0,72,3,25,89,5
+261325.0,72,3,25,89,5
+261327.0,68,3,29,Not Available,Not Available
+261328.0,57,8,35,Not Available,Not Available
+261329.0,73,2,25,91,5
+261330.0,65,3,32,87,4
+261331.0,73,3,24,90,5
+261332.0,68,4,28,Not Available,Not Available
+261333.0,63,1,36,Not Available,Not Available
+261335.0,82,6,12,Not Available,Not Available
+261336.0,55,11,34,Not Available,Not Available
+261337.0,67,6,27,88,4
+261338.0,67,2,31,88,4
+263301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+263302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+263303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+263304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+270003.0,59,7,34,84,3
+270004.0,61,7,32,84,3
+270012.0,58,10,32,82,3
+270014.0,62,4,34,86,4
+270017.0,58,6,36,84,3
+270023.0,57,9,34,82,3
+270049.0,56,8,36,82,3
+270051.0,55,9,36,81,3
+270057.0,57,9,34,82,3
+270074.0,Not Available,Not Available,Not Available,Not Available,Not Available
+270086.0,62,9,29,84,3
+271300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271312.0,84,0,16,Not Available,Not Available
+271313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271316.0,58,4,38,Not Available,Not Available
+271317.0,68,6,26,87,4
+271318.0,71,1,28,Not Available,Not Available
+271319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271320.0,75,1,24,91,5
+271321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271323.0,63,4,33,Not Available,Not Available
+271324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271325.0,65,2,33,Not Available,Not Available
+271326.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271330.0,68,11,21,Not Available,Not Available
+271331.0,50,0,50,Not Available,Not Available
+271332.0,67,3,30,Not Available,Not Available
+271333.0,69,16,15,Not Available,Not Available
+271334.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271335.0,63,11,26,83,3
+271336.0,66,7,27,86,4
+271337.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271340.0,66,8,26,86,4
+271341.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271342.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271343.0,61,7,32,Not Available,Not Available
+271344.0,68,4,28,88,4
+271345.0,71,4,25,89,5
+271346.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271347.0,67,5,28,87,4
+271348.0,Not Available,Not Available,Not Available,Not Available,Not Available
+271389.0,Not Available,Not Available,Not Available,Not Available,Not Available
+280003.0,58,9,33,82,3
+280009.0,60,7,33,84,3
+280013.0,59,9,32,83,3
+280020.0,60,9,31,83,3
+280023.0,66,4,30,87,4
+280032.0,66,5,29,87,4
+280040.0,63,8,29,85,4
+280059.0,Not Available,Not Available,Not Available,Not Available,Not Available
+280060.0,53,14,33,79,2
+280061.0,46,17,37,75,2
+280065.0,72,5,23,89,5
+280077.0,71,5,24,88,4
+280081.0,56,12,32,81,3
+280105.0,72,4,24,89,5
+280111.0,64,6,30,86,4
+280125.0,65,7,28,85,4
+280127.0,88,1,11,Not Available,Not Available
+280128.0,58,9,33,82,3
+280129.0,83,3,14,93,5
+280130.0,63,6,31,85,4
+280131.0,92,1,7,97,5
+280132.0,63,7,30,85,4
+280133.0,67,2,31,89,5
+280134.0,65,6,29,86,4
+280139.0,67,5,28,87,4
+281300.0,77,3,20,Not Available,Not Available
+281301.0,66,6,28,Not Available,Not Available
+281302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281304.0,81,3,16,93,5
+281305.0,66,9,25,Not Available,Not Available
+281306.0,73,0,27,Not Available,Not Available
+281307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281308.0,81,0,19,Not Available,Not Available
+281309.0,82,5,13,Not Available,Not Available
+281310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281313.0,75,4,21,Not Available,Not Available
+281314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281315.0,77,3,20,Not Available,Not Available
+281316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281318.0,68,5,27,Not Available,Not Available
+281319.0,68,0,32,Not Available,Not Available
+281320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281322.0,71,5,24,88,4
+281323.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281326.0,78,0,22,Not Available,Not Available
+281327.0,84,3,13,Not Available,Not Available
+281328.0,74,1,25,Not Available,Not Available
+281329.0,70,5,25,88,4
+281331.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281332.0,74,5,21,Not Available,Not Available
+281333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281334.0,69,6,25,88,4
+281335.0,81,1,18,Not Available,Not Available
+281336.0,64,6,30,87,4
+281338.0,72,10,18,Not Available,Not Available
+281339.0,78,5,17,Not Available,Not Available
+281340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281341.0,70,6,24,88,4
+281342.0,70,0,30,Not Available,Not Available
+281343.0,86,3,11,Not Available,Not Available
+281344.0,81,3,16,Not Available,Not Available
+281345.0,81,1,18,Not Available,Not Available
+281346.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281347.0,75,3,22,Not Available,Not Available
+281348.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281349.0,69,4,27,Not Available,Not Available
+281350.0,89,0,11,Not Available,Not Available
+281351.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281352.0,77,1,22,92,5
+281353.0,50,6,44,Not Available,Not Available
+281354.0,76,1,23,Not Available,Not Available
+281355.0,73,3,24,Not Available,Not Available
+281356.0,77,4,19,Not Available,Not Available
+281357.0,73,10,17,87,4
+281358.0,60,3,37,Not Available,Not Available
+281359.0,69,3,28,89,5
+281360.0,Not Available,Not Available,Not Available,Not Available,Not Available
+281361.0,63,6,31,Not Available,Not Available
+281362.0,79,2,19,92,5
+281363.0,75,2,23,Not Available,Not Available
+281364.0,71,3,26,89,5
+281365.0,76,3,21,Not Available,Not Available
+283300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+283301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+290001.0,49,14,37,78,2
+290003.0,50,20,30,74,1
+290005.0,49,19,32,75,2
+290007.0,45,23,32,72,1
+290008.0,72,10,18,87,4
+290009.0,48,14,38,78,2
+290012.0,Not Available,Not Available,Not Available,Not Available,Not Available
+290019.0,50,12,38,80,2
+290021.0,49,17,34,76,2
+290032.0,54,11,35,80,2
+290039.0,50,18,32,76,2
+290041.0,58,10,32,82,3
+290042.0,Not Available,Not Available,Not Available,Not Available,Not Available
+290045.0,54,16,30,78,2
+290046.0,50,19,31,75,2
+290047.0,53,14,33,79,2
+290049.0,47,17,36,76,2
+290053.0,57,11,32,81,3
+290054.0,55,11,34,81,3
+290057.0,55,17,28,77,2
+290058.0,81,0,19,Not Available,Not Available
+290061.0,62,7,31,85,4
+291300.0,55,16,29,Not Available,Not Available
+291301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+291302.0,66,8,26,Not Available,Not Available
+291303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+291304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+291306.0,45,17,38,76,2
+291307.0,63,6,31,85,4
+291308.0,59,5,36,Not Available,Not Available
+291309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+291311.0,61,9,30,83,3
+291312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+291313.0,57,9,34,83,3
+291314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+300001.0,48,16,36,76,2
+300003.0,45,19,36,74,1
+300005.0,52,10,38,80,2
+300011.0,57,11,32,81,3
+300012.0,44,25,31,71,1
+300014.0,63,10,27,84,3
+300017.0,49,10,41,79,2
+300018.0,52,13,35,79,2
+300019.0,43,21,36,72,1
+300020.0,52,14,34,79,2
+300023.0,44,14,42,76,2
+300029.0,48,16,36,76,2
+300034.0,49,16,35,76,2
+301300.0,62,5,33,Not Available,Not Available
+301301.0,44,13,43,76,2
+301302.0,63,4,33,86,4
+301303.0,58,5,37,Not Available,Not Available
+301304.0,62,6,32,85,4
+301305.0,58,8,34,83,3
+301306.0,58,17,25,Not Available,Not Available
+301307.0,51,10,39,80,2
+301308.0,70,8,22,Not Available,Not Available
+301309.0,56,11,33,81,3
+301310.0,61,7,32,Not Available,Not Available
+301311.0,65,6,29,86,4
+301312.0,70,4,26,88,4
+310001.0,54,17,29,78,2
+310002.0,57,16,27,79,2
+310003.0,52,18,30,77,2
+310005.0,52,13,35,79,2
+310006.0,55,13,32,81,3
+310008.0,48,18,34,76,2
+310009.0,46,19,35,74,1
+310010.0,64,10,26,84,3
+310011.0,46,17,37,75,2
+310012.0,53,15,32,78,2
+310014.0,51,14,35,78,2
+310015.0,52,14,34,78,2
+310016.0,50,25,25,73,1
+310017.0,55,12,33,80,2
+310019.0,47,22,31,73,1
+310022.0,58,13,29,81,3
+310024.0,49,17,34,76,2
+310025.0,52,16,32,77,2
+310027.0,51,20,29,75,2
+310028.0,47,15,38,76,2
+310029.0,42,21,37,72,1
+310031.0,51,14,35,78,2
+310032.0,56,12,32,80,2
+310034.0,51,13,36,78,2
+310038.0,44,23,33,71,1
+310039.0,48,18,34,75,2
+310040.0,46,15,39,76,2
+310041.0,38,23,39,70,1
+310044.0,52,13,35,79,2
+310045.0,56,12,32,80,2
+310047.0,56,13,31,80,2
+310048.0,47,19,34,75,2
+310050.0,54,13,33,80,2
+310051.0,49,18,33,76,2
+310052.0,46,15,39,76,2
+310054.0,49,15,36,77,2
+310057.0,45,21,34,72,1
+310058.0,53,14,33,Not Available,Not Available
+310060.0,59,10,31,82,3
+310061.0,48,20,32,75,2
+310064.0,44,21,35,72,1
+310069.0,67,6,27,87,4
+310070.0,46,20,34,73,1
+310073.0,44,19,37,73,1
+310074.0,54,17,29,77,2
+310075.0,50,14,36,77,2
+310076.0,54,14,32,79,2
+310083.0,62,21,17,80,2
+310084.0,54,9,37,80,2
+310086.0,56,12,32,80,2
+310092.0,50,21,29,75,2
+310096.0,57,14,29,81,3
+310108.0,41,23,36,70,1
+310110.0,56,13,31,80,2
+310111.0,46,19,35,74,1
+310112.0,48,17,35,76,2
+310113.0,41,21,38,72,1
+310115.0,40,21,39,71,1
+310118.0,67,10,23,85,4
+310119.0,53,17,30,77,2
+310130.0,62,12,26,83,3
+310131.0,Not Available,Not Available,Not Available,Not Available,Not Available
+313300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+313302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+320001.0,42,23,35,70,1
+320002.0,49,12,39,78,2
+320004.0,58,12,30,81,3
+320005.0,53,12,35,79,2
+320006.0,59,10,31,82,3
+320009.0,53,15,32,78,2
+320011.0,65,6,29,86,4
+320017.0,52,13,35,79,2
+320018.0,51,15,34,78,2
+320021.0,58,11,31,82,3
+320022.0,58,12,30,81,3
+320030.0,75,6,19,Not Available,Not Available
+320033.0,78,3,19,92,5
+320057.0,Not Available,Not Available,Not Available,Not Available,Not Available
+320059.0,63,10,27,84,3
+320060.0,64,16,20,Not Available,Not Available
+320061.0,58,16,26,79,2
+320062.0,Not Available,Not Available,Not Available,Not Available,Not Available
+320063.0,55,8,37,82,3
+320065.0,69,5,26,Not Available,Not Available
+320074.0,55,13,32,80,2
+320084.0,Not Available,Not Available,Not Available,Not Available,Not Available
+320085.0,58,11,31,82,3
+320086.0,77,2,21,92,5
+320089.0,58,10,32,82,3
+320090.0,64,10,26,84,3
+320091.0,69,6,25,88,4
+321300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+321301.0,81,2,17,Not Available,Not Available
+321302.0,66,7,27,Not Available,Not Available
+321304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+321305.0,73,5,22,89,5
+321306.0,64,7,29,85,4
+321307.0,66,2,32,Not Available,Not Available
+321308.0,72,6,22,Not Available,Not Available
+321309.0,58,15,27,Not Available,Not Available
+321310.0,59,8,33,83,3
+321311.0,64,6,30,86,4
+321312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+321313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+330005.0,42,20,38,73,1
+330006.0,49,18,33,76,2
+330008.0,54,9,37,81,3
+330009.0,49,25,26,71,1
+330011.0,50,16,34,78,2
+330013.0,36,25,39,68,1
+330014.0,51,18,31,76,2
+330019.0,47,24,29,72,1
+330023.0,63,8,29,85,4
+330024.0,43,22,35,71,1
+330027.0,41,20,39,72,1
+330028.0,43,20,37,72,1
+330030.0,41,18,41,73,1
+330033.0,62,10,28,84,3
+330043.0,51,19,30,75,2
+330044.0,50,14,36,78,2
+330045.0,46,16,38,75,2
+330046.0,45,21,34,73,1
+330047.0,38,23,39,70,1
+330049.0,57,8,35,83,3
+330055.0,45,19,36,74,1
+330056.0,54,21,25,75,2
+330057.0,43,15,42,74,1
+330058.0,56,11,33,81,3
+330059.0,52,18,30,76,2
+330065.0,48,15,37,77,2
+330073.0,45,13,42,76,2
+330074.0,48,16,36,76,2
+330078.0,50,13,37,78,2
+330079.0,61,7,32,84,3
+330080.0,47,23,30,72,1
+330085.0,46,14,40,76,2
+330086.0,63,13,24,Not Available,Not Available
+330090.0,53,14,33,79,2
+330094.0,51,15,34,78,2
+330096.0,58,7,35,83,3
+330100.0,Not Available,Not Available,Not Available,Not Available,Not Available
+330101.0,52,18,30,76,2
+330102.0,49,16,35,77,2
+330103.0,45,20,35,73,1
+330104.0,41,22,37,71,1
+330106.0,50,17,33,77,2
+330107.0,53,14,33,79,2
+330111.0,53,7,40,82,3
+330115.0,61,8,31,84,3
+330119.0,45,19,36,74,1
+330125.0,41,25,34,69,1
+330126.0,50,15,35,77,2
+330127.0,50,22,28,74,1
+330128.0,45,23,32,72,1
+330135.0,56,13,31,80,2
+330136.0,43,18,39,74,1
+330140.0,56,11,33,81,3
+330141.0,35,30,35,64,1
+330144.0,63,2,35,Not Available,Not Available
+330151.0,61,5,34,85,4
+330153.0,44,18,38,74,1
+330157.0,52,14,34,79,2
+330158.0,46,19,35,74,1
+330160.0,41,21,38,71,1
+330162.0,52,12,36,79,2
+330164.0,47,19,34,74,1
+330166.0,60,6,34,Not Available,Not Available
+330169.0,45,23,32,72,1
+330175.0,42,22,36,71,1
+330180.0,55,12,33,81,3
+330181.0,58,11,31,81,3
+330182.0,48,15,37,77,2
+330184.0,48,22,30,73,1
+330185.0,60,9,31,83,3
+330188.0,54,12,34,80,2
+330191.0,43,19,38,73,1
+330193.0,48,16,36,76,2
+330194.0,43,21,36,73,1
+330195.0,58,13,29,81,3
+330196.0,56,15,29,79,2
+330197.0,42,17,41,75,2
+330198.0,48,20,32,75,2
+330199.0,45,18,37,74,1
+330202.0,47,20,33,75,2
+330203.0,42,23,35,71,1
+330204.0,37,31,32,66,1
+330205.0,59,11,30,81,3
+330208.0,46,21,33,73,1
+330211.0,51,7,42,81,3
+330214.0,53,16,31,77,2
+330215.0,51,14,35,78,2
+330218.0,57,11,32,82,3
+330219.0,46,16,38,76,2
+330221.0,48,19,33,76,2
+330222.0,48,15,37,77,2
+330224.0,45,20,35,73,1
+330226.0,45,21,34,73,1
+330229.0,59,10,31,83,3
+330231.0,57,19,24,77,2
+330233.0,51,20,29,75,2
+330234.0,34,30,36,65,1
+330235.0,40,23,37,71,1
+330238.0,46,14,40,76,2
+330239.0,51,13,36,78,2
+330240.0,50,21,29,74,1
+330241.0,49,15,36,77,2
+330245.0,38,20,42,71,1
+330246.0,52,13,35,78,2
+330250.0,51,14,35,78,2
+330259.0,58,13,29,80,2
+330261.0,42,20,38,72,1
+330264.0,48,18,34,75,2
+330265.0,54,11,35,80,2
+330267.0,54,15,31,78,2
+330270.0,57,14,29,80,2
+330273.0,51,15,34,78,2
+330276.0,49,12,39,79,2
+330277.0,53,12,35,79,2
+330279.0,40,19,41,72,1
+330285.0,41,22,37,71,1
+330286.0,41,21,38,71,1
+330304.0,48,18,34,75,2
+330307.0,52,15,33,78,2
+330331.0,46,19,35,75,2
+330332.0,45,18,37,74,1
+330350.0,63,17,20,80,2
+330386.0,49,19,32,74,1
+330393.0,47,19,34,74,1
+330394.0,35,25,40,67,1
+330395.0,42,28,30,69,1
+330396.0,53,17,30,77,2
+330399.0,51,23,26,74,1
+330401.0,50,16,34,76,2
+330405.0,Not Available,Not Available,Not Available,Not Available,Not Available
+330406.0,Not Available,Not Available,Not Available,Not Available,Not Available
+330411.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331302.0,61,1,38,Not Available,Not Available
+331303.0,59,5,36,Not Available,Not Available
+331304.0,74,2,24,Not Available,Not Available
+331305.0,57,11,32,Not Available,Not Available
+331307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331309.0,55,0,45,Not Available,Not Available
+331310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331311.0,58,9,33,83,3
+331312.0,66,2,32,Not Available,Not Available
+331313.0,77,8,15,Not Available,Not Available
+331314.0,62,4,34,Not Available,Not Available
+331315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331316.0,66,7,27,86,4
+331317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+331319.0,64,14,22,Not Available,Not Available
+331320.0,60,6,34,84,3
+331321.0,59,6,35,83,3
+331322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+333301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+340001.0,60,10,30,83,3
+340002.0,52,14,34,78,2
+340003.0,59,8,33,83,3
+340004.0,50,17,33,76,2
+340008.0,58,10,32,82,3
+340010.0,57,11,32,81,3
+340013.0,61,7,32,84,3
+340014.0,58,10,32,82,3
+340015.0,56,8,36,82,3
+340016.0,50,9,41,79,2
+340017.0,59,9,32,83,3
+340020.0,52,17,31,76,2
+340021.0,57,13,30,81,3
+340023.0,67,5,28,87,4
+340024.0,63,5,32,86,4
+340027.0,53,13,34,79,2
+340028.0,59,12,29,82,3
+340030.0,64,7,29,85,4
+340032.0,43,18,39,74,1
+340039.0,59,7,34,84,3
+340040.0,57,10,33,81,3
+340041.0,54,11,35,81,3
+340042.0,55,15,30,79,2
+340047.0,59,11,30,82,3
+340049.0,77,5,18,90,5
+340050.0,67,7,26,86,4
+340051.0,62,7,31,85,4
+340053.0,66,9,25,85,4
+340060.0,53,10,37,81,3
+340061.0,61,9,30,84,3
+340064.0,59,8,33,83,3
+340068.0,53,14,33,79,2
+340069.0,57,10,33,82,3
+340070.0,49,13,38,78,2
+340071.0,68,6,26,87,4
+340073.0,67,6,27,87,4
+340075.0,52,14,34,79,2
+340084.0,80,6,14,Not Available,Not Available
+340085.0,60,7,33,84,3
+340087.0,68,3,29,88,4
+340090.0,66,6,28,87,4
+340091.0,60,9,31,83,3
+340096.0,55,12,33,80,2
+340097.0,66,6,28,86,4
+340098.0,57,8,35,82,3
+340099.0,48,20,32,74,1
+340107.0,61,10,29,83,3
+340109.0,65,8,27,85,4
+340113.0,54,13,33,79,2
+340114.0,61,9,30,84,3
+340115.0,63,8,29,85,4
+340116.0,54,13,33,79,2
+340119.0,61,9,30,84,3
+340120.0,68,5,27,87,4
+340123.0,60,7,33,84,3
+340126.0,62,9,29,83,3
+340127.0,56,8,36,83,3
+340129.0,53,11,36,80,2
+340130.0,62,10,28,84,3
+340131.0,61,9,30,84,3
+340132.0,55,14,31,79,2
+340141.0,58,12,30,81,3
+340142.0,61,9,30,84,3
+340143.0,61,6,33,85,4
+340144.0,Not Available,Not Available,Not Available,Not Available,Not Available
+340145.0,71,5,24,88,4
+340147.0,56,12,32,80,2
+340148.0,77,2,21,92,5
+340151.0,55,12,33,80,2
+340155.0,57,9,34,82,3
+340156.0,74,6,20,Not Available,Not Available
+340158.0,67,5,28,87,4
+340159.0,61,6,33,Not Available,Not Available
+340166.0,57,13,30,80,2
+340168.0,Not Available,Not Available,Not Available,Not Available,Not Available
+340171.0,61,11,28,83,3
+340173.0,56,9,35,83,3
+340183.0,59,8,33,83,3
+340184.0,45,18,37,74,1
+340187.0,79,1,20,93,5
+340188.0,77,1,22,92,5
+340190.0,78,3,19,92,5
+340195.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341304.0,89,2,9,Not Available,Not Available
+341305.0,75,5,20,Not Available,Not Available
+341307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341311.0,61,7,32,85,4
+341314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341315.0,77,6,17,Not Available,Not Available
+341316.0,68,3,29,Not Available,Not Available
+341317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341318.0,58,14,28,80,2
+341319.0,60,6,34,84,3
+341320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+341322.0,58,7,35,84,3
+341323.0,79,4,17,Not Available,Not Available
+341324.0,58,8,34,83,3
+341325.0,64,7,29,87,4
+341326.0,58,8,34,83,3
+341327.0,71,6,23,88,4
+341328.0,59,13,28,80,2
+341329.0,72,6,22,88,4
+350002.0,56,9,35,82,3
+350006.0,52,11,37,80,2
+350011.0,64,7,29,86,4
+350015.0,54,11,35,80,2
+350019.0,49,12,39,78,2
+350063.0,72,1,27,Not Available,Not Available
+350070.0,61,8,31,84,3
+351300.0,70,20,10,Not Available,Not Available
+351301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351302.0,68,2,30,Not Available,Not Available
+351303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351310.0,79,3,18,Not Available,Not Available
+351311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351314.0,54,4,42,Not Available,Not Available
+351315.0,87,0,13,Not Available,Not Available
+351316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351318.0,82,0,18,Not Available,Not Available
+351319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351321.0,88,0,12,Not Available,Not Available
+351322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351323.0,81,1,18,Not Available,Not Available
+351324.0,86,0,14,Not Available,Not Available
+351325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351326.0,59,3,38,Not Available,Not Available
+351327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351328.0,90,1,9,Not Available,Not Available
+351329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+351330.0,65,7,28,Not Available,Not Available
+351331.0,69,0,31,Not Available,Not Available
+351332.0,76,9,15,Not Available,Not Available
+351333.0,73,6,21,Not Available,Not Available
+351334.0,65,8,27,85,4
+351335.0,75,3,22,90,5
+351336.0,66,5,29,87,4
+351364.0,Not Available,Not Available,Not Available,Not Available,Not Available
+360001.0,60,9,31,83,3
+360002.0,62,6,32,85,4
+360003.0,57,12,31,81,3
+360006.0,55,9,36,81,3
+360008.0,64,6,30,85,4
+360009.0,51,10,39,80,2
+360010.0,40,20,40,71,1
+360011.0,58,8,34,83,3
+360012.0,52,13,35,79,2
+360013.0,62,9,29,84,3
+360014.0,56,10,34,81,3
+360016.0,61,9,30,83,3
+360017.0,53,14,33,79,2
+360020.0,54,12,34,80,2
+360025.0,58,8,34,83,3
+360026.0,57,7,36,Not Available,Not Available
+360027.0,41,19,40,72,1
+360029.0,69,5,26,87,4
+360032.0,69,5,26,88,4
+360035.0,57,10,33,81,3
+360036.0,51,11,38,80,2
+360039.0,59,9,32,84,3
+360040.0,55,9,36,81,3
+360041.0,53,11,36,80,2
+360044.0,68,6,26,87,4
+360046.0,67,6,27,87,4
+360048.0,57,12,31,81,3
+360051.0,55,13,32,80,2
+360054.0,65,7,28,85,4
+360055.0,37,22,41,69,1
+360056.0,56,10,34,82,3
+360058.0,69,2,29,89,5
+360059.0,61,9,30,83,3
+360064.0,43,21,36,71,1
+360065.0,55,10,35,81,3
+360066.0,56,9,35,82,3
+360068.0,57,10,33,82,3
+360070.0,44,18,38,73,1
+360071.0,67,5,28,87,4
+360072.0,53,12,35,80,2
+360075.0,53,12,35,79,2
+360076.0,62,6,32,85,4
+360077.0,54,12,34,80,2
+360078.0,50,12,38,79,2
+360079.0,61,8,31,84,3
+360080.0,59,12,29,81,3
+360082.0,48,15,37,76,2
+360084.0,45,15,40,75,2
+360085.0,55,11,34,80,2
+360086.0,48,15,37,76,2
+360087.0,47,12,41,77,2
+360089.0,59,9,32,83,3
+360091.0,41,19,40,73,1
+360092.0,73,4,23,90,5
+360095.0,63,7,30,85,4
+360096.0,66,7,27,87,4
+360098.0,51,13,36,79,2
+360107.0,63,1,36,87,4
+360109.0,54,13,33,80,2
+360112.0,56,11,33,81,3
+360118.0,51,11,38,79,2
+360121.0,64,5,31,87,4
+360123.0,55,12,33,80,2
+360125.0,41,18,41,73,1
+360131.0,51,12,37,79,2
+360132.0,50,13,37,78,2
+360133.0,52,14,34,78,2
+360134.0,57,10,33,82,3
+360137.0,50,16,34,77,2
+360143.0,46,15,39,76,2
+360144.0,54,15,31,79,2
+360145.0,53,13,34,79,2
+360147.0,49,11,40,78,2
+360148.0,56,9,35,81,3
+360150.0,67,6,27,87,4
+360152.0,60,10,30,83,3
+360155.0,61,9,30,84,3
+360156.0,59,10,31,83,3
+360159.0,43,19,38,73,1
+360161.0,44,16,40,75,2
+360163.0,61,8,31,84,3
+360170.0,58,5,37,84,3
+360172.0,54,14,32,79,2
+360174.0,60,8,32,83,3
+360175.0,60,10,30,83,3
+360179.0,50,13,37,78,2
+360180.0,51,15,34,78,2
+360185.0,52,9,39,80,2
+360189.0,60,7,33,84,3
+360197.0,70,8,22,87,4
+360203.0,54,12,34,79,2
+360210.0,63,6,31,85,4
+360211.0,45,14,41,76,2
+360218.0,53,11,36,79,2
+360230.0,45,20,35,73,1
+360234.0,60,9,31,83,3
+360236.0,54,11,35,80,2
+360239.0,59,9,32,83,3
+360245.0,Not Available,Not Available,Not Available,Not Available,Not Available
+360247.0,Not Available,Not Available,Not Available,Not Available,Not Available
+360259.0,58,8,34,83,3
+360263.0,81,5,14,92,5
+360266.0,79,2,19,92,5
+360270.0,73,2,25,90,5
+360276.0,56,12,32,81,3
+360348.0,61,9,30,84,3
+360351.0,74,5,21,90,5
+360352.0,75,5,20,90,5
+360354.0,63,6,31,85,4
+360355.0,84,2,14,Not Available,Not Available
+360358.0,66,5,29,Not Available,Not Available
+360359.0,54,11,35,81,3
+360360.0,63,7,30,85,4
+360361.0,Not Available,Not Available,Not Available,Not Available,Not Available
+360364.0,66,6,28,87,4
+360365.0,57,9,34,82,3
+360367.0,74,5,21,90,5
+360368.0,66,4,30,87,4
+361300.0,57,14,29,Not Available,Not Available
+361301.0,76,2,22,Not Available,Not Available
+361302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361303.0,58,9,33,83,3
+361304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361306.0,70,7,23,88,4
+361307.0,63,4,33,86,4
+361308.0,65,2,33,Not Available,Not Available
+361309.0,65,3,32,Not Available,Not Available
+361310.0,77,6,17,Not Available,Not Available
+361311.0,71,4,25,Not Available,Not Available
+361312.0,57,1,42,Not Available,Not Available
+361313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361314.0,49,11,40,Not Available,Not Available
+361315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361316.0,60,15,25,Not Available,Not Available
+361318.0,55,10,35,81,3
+361319.0,56,9,35,82,3
+361320.0,73,5,22,Not Available,Not Available
+361321.0,63,9,28,Not Available,Not Available
+361322.0,59,0,41,Not Available,Not Available
+361323.0,49,13,38,78,2
+361324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361325.0,56,7,37,83,3
+361326.0,55,7,38,Not Available,Not Available
+361327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+361328.0,72,3,25,89,5
+361329.0,62,9,29,83,3
+361330.0,58,8,34,Not Available,Not Available
+361331.0,50,11,39,Not Available,Not Available
+361332.0,68,7,25,87,4
+361333.0,47,12,41,78,2
+361334.0,60,20,20,Not Available,Not Available
+363300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+363309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+370001.0,60,9,31,83,3
+370002.0,59,6,35,84,3
+370004.0,65,6,29,86,4
+370006.0,63,8,29,84,3
+370008.0,64,6,30,86,4
+370013.0,61,11,28,83,3
+370014.0,57,7,36,83,3
+370015.0,71,2,27,Not Available,Not Available
+370016.0,63,7,30,84,3
+370018.0,67,4,29,88,4
+370019.0,69,3,28,88,4
+370020.0,53,14,33,79,2
+370022.0,62,8,30,84,3
+370023.0,63,7,30,85,4
+370025.0,59,9,32,84,3
+370026.0,61,9,30,83,3
+370028.0,60,7,33,84,3
+370034.0,60,8,32,83,3
+370037.0,61,10,29,83,3
+370039.0,67,8,25,86,4
+370041.0,Not Available,Not Available,Not Available,Not Available,Not Available
+370047.0,62,9,29,84,3
+370049.0,62,5,33,86,4
+370054.0,67,4,29,89,5
+370056.0,60,10,30,82,3
+370057.0,84,1,15,Not Available,Not Available
+370078.0,59,7,34,83,3
+370083.0,55,18,27,Not Available,Not Available
+370089.0,52,12,36,79,2
+370091.0,62,6,32,86,4
+370093.0,56,12,32,80,2
+370094.0,61,8,31,84,3
+370097.0,63,9,28,84,3
+370099.0,73,4,23,Not Available,Not Available
+370100.0,77,4,19,Not Available,Not Available
+370106.0,59,10,31,82,3
+370112.0,64,2,34,Not Available,Not Available
+370113.0,72,5,23,88,4
+370114.0,51,12,37,79,2
+370149.0,68,6,26,87,4
+370153.0,63,11,26,Not Available,Not Available
+370158.0,67,7,26,Not Available,Not Available
+370166.0,65,8,27,Not Available,Not Available
+370170.0,79,5,16,Not Available,Not Available
+370171.0,55,8,37,82,3
+370172.0,78,4,18,91,5
+370173.0,72,5,23,89,5
+370178.0,67,1,32,Not Available,Not Available
+370180.0,75,5,20,90,5
+370183.0,81,2,17,Not Available,Not Available
+370192.0,92,1,7,Not Available,Not Available
+370199.0,65,8,27,85,4
+370201.0,81,2,17,93,5
+370202.0,54,9,37,81,3
+370203.0,67,9,24,85,4
+370206.0,80,4,16,92,5
+370210.0,82,3,15,93,5
+370211.0,73,3,24,90,5
+370212.0,85,4,11,Not Available,Not Available
+370214.0,Not Available,Not Available,Not Available,Not Available,Not Available
+370215.0,78,3,19,92,5
+370216.0,85,1,14,95,5
+370218.0,63,3,34,87,4
+370220.0,89,3,8,95,5
+370222.0,81,2,17,93,5
+370225.0,91,1,8,Not Available,Not Available
+370227.0,59,6,35,84,3
+370228.0,79,2,19,92,5
+370234.0,77,3,20,91,5
+370235.0,71,3,26,89,5
+370236.0,70,6,24,88,4
+370237.0,66,3,31,89,5
+370240.0,73,9,18,Not Available,Not Available
+370243.0,Not Available,Not Available,Not Available,Not Available,Not Available
+370244.0,Not Available,Not Available,Not Available,Not Available,Not Available
+370245.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371302.0,71,5,24,Not Available,Not Available
+371303.0,68,0,32,Not Available,Not Available
+371304.0,59,8,33,Not Available,Not Available
+371305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371306.0,68,6,26,Not Available,Not Available
+371307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371309.0,64,14,22,Not Available,Not Available
+371310.0,63,5,32,Not Available,Not Available
+371311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371313.0,80,4,16,Not Available,Not Available
+371314.0,53,6,41,Not Available,Not Available
+371316.0,49,6,45,Not Available,Not Available
+371317.0,74,1,25,Not Available,Not Available
+371318.0,53,21,26,Not Available,Not Available
+371319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371321.0,61,5,34,Not Available,Not Available
+371322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371323.0,61,5,34,Not Available,Not Available
+371325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371326.0,77,0,23,Not Available,Not Available
+371327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371328.0,79,0,21,Not Available,Not Available
+371329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371330.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371331.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371334.0,63,9,28,Not Available,Not Available
+371335.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371336.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371337.0,60,6,34,Not Available,Not Available
+371338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371341.0,Not Available,Not Available,Not Available,Not Available,Not Available
+371342.0,83,3,14,Not Available,Not Available
+373300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+373303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+380001.0,58,9,33,82,3
+380002.0,51,12,37,80,2
+380004.0,57,9,34,82,3
+380005.0,51,13,36,79,2
+380007.0,56,10,34,82,3
+380009.0,52,15,33,78,2
+380014.0,39,20,41,72,1
+380017.0,61,9,30,84,3
+380018.0,48,13,39,78,2
+380020.0,55,11,34,81,3
+380021.0,50,10,40,81,3
+380022.0,64,7,29,85,4
+380025.0,48,12,40,78,2
+380027.0,50,12,38,79,2
+380029.0,62,8,30,84,3
+380033.0,Not Available,Not Available,Not Available,Not Available,Not Available
+380037.0,55,8,37,81,3
+380038.0,49,10,41,79,2
+380047.0,60,10,30,83,3
+380050.0,52,12,36,80,2
+380051.0,58,9,33,82,3
+380052.0,52,5,43,83,3
+380056.0,61,6,33,85,4
+380060.0,46,13,41,77,2
+380061.0,57,10,33,82,3
+380071.0,57,7,36,83,3
+380075.0,52,15,33,78,2
+380082.0,48,12,40,78,2
+380089.0,51,8,41,80,2
+380090.0,56,9,35,82,3
+380091.0,51,15,34,78,2
+380102.0,62,9,29,84,3
+380103.0,60,7,33,84,3
+381301.0,84,0,16,Not Available,Not Available
+381302.0,63,10,27,84,3
+381303.0,52,17,31,76,2
+381304.0,51,14,35,Not Available,Not Available
+381305.0,62,0,38,Not Available,Not Available
+381306.0,64,2,34,Not Available,Not Available
+381307.0,71,9,20,Not Available,Not Available
+381308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+381309.0,58,9,33,Not Available,Not Available
+381310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+381311.0,38,18,44,Not Available,Not Available
+381312.0,60,7,33,Not Available,Not Available
+381313.0,68,8,24,86,4
+381314.0,63,4,33,86,4
+381315.0,65,5,30,Not Available,Not Available
+381316.0,59,10,31,82,3
+381317.0,64,6,30,86,4
+381318.0,74,4,22,89,5
+381319.0,69,4,27,88,4
+381320.0,62,9,29,84,3
+381321.0,60,8,32,84,3
+381322.0,62,3,35,Not Available,Not Available
+381323.0,61,8,31,83,3
+381324.0,65,5,30,Not Available,Not Available
+381325.0,58,9,33,83,3
+383300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390001.0,42,21,37,72,1
+390002.0,56,9,35,82,3
+390003.0,56,11,33,81,3
+390004.0,44,17,39,74,1
+390006.0,50,14,36,78,2
+390009.0,50,13,37,79,2
+390012.0,46,18,36,75,2
+390013.0,65,5,30,86,4
+390016.0,46,14,40,77,2
+390025.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390026.0,47,20,33,74,1
+390027.0,50,19,31,75,2
+390028.0,52,12,36,79,2
+390030.0,53,12,35,79,2
+390032.0,51,14,35,78,2
+390035.0,59,7,34,83,3
+390036.0,52,11,37,79,2
+390037.0,55,12,33,81,3
+390039.0,51,9,40,80,2
+390041.0,54,11,35,81,3
+390042.0,55,10,35,81,3
+390044.0,47,13,40,77,2
+390045.0,51,14,35,79,2
+390046.0,40,17,43,73,1
+390048.0,50,14,36,78,2
+390049.0,55,11,34,80,2
+390050.0,52,16,32,77,2
+390056.0,42,15,43,75,2
+390057.0,55,11,34,81,3
+390058.0,49,14,37,77,2
+390062.0,59,10,31,83,3
+390063.0,44,17,39,75,2
+390065.0,42,19,39,72,1
+390066.0,46,18,36,75,2
+390067.0,63,8,29,84,3
+390068.0,52,11,37,80,2
+390070.0,47,20,33,75,2
+390073.0,39,21,40,70,1
+390079.0,51,13,36,78,2
+390081.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390086.0,43,19,38,73,1
+390090.0,65,8,27,85,4
+390091.0,50,13,37,78,2
+390093.0,60,8,32,83,3
+390096.0,49,15,36,77,2
+390097.0,51,13,36,78,2
+390100.0,52,14,34,79,2
+390101.0,64,6,30,85,4
+390102.0,50,11,39,79,2
+390104.0,66,7,27,Not Available,Not Available
+390107.0,58,8,34,83,3
+390110.0,39,24,37,69,1
+390111.0,67,6,27,87,4
+390112.0,58,6,36,83,3
+390113.0,46,14,40,76,2
+390114.0,57,9,34,82,3
+390115.0,46,17,37,75,2
+390116.0,48,17,35,77,2
+390117.0,55,7,38,82,3
+390123.0,49,15,36,77,2
+390125.0,64,5,31,86,4
+390127.0,51,10,39,80,2
+390133.0,60,10,30,82,3
+390137.0,53,12,35,79,2
+390138.0,63,5,32,86,4
+390139.0,61,8,31,84,3
+390142.0,58,18,24,78,2
+390145.0,49,12,39,78,2
+390146.0,45,15,40,76,2
+390147.0,50,14,36,78,2
+390150.0,72,4,24,Not Available,Not Available
+390151.0,62,7,31,85,4
+390153.0,50,14,36,78,2
+390156.0,56,16,28,79,2
+390157.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390160.0,51,11,38,79,2
+390162.0,63,9,28,84,3
+390163.0,52,15,33,78,2
+390164.0,51,15,34,78,2
+390168.0,46,13,41,76,2
+390173.0,49,15,36,76,2
+390174.0,52,15,33,78,2
+390178.0,60,9,31,83,3
+390179.0,62,5,33,86,4
+390180.0,44,19,37,74,1
+390183.0,54,11,35,81,3
+390184.0,47,13,40,Not Available,Not Available
+390185.0,52,15,33,77,2
+390195.0,55,13,32,80,2
+390198.0,55,13,32,Not Available,Not Available
+390199.0,53,10,37,81,3
+390201.0,54,10,36,81,3
+390203.0,52,12,36,79,2
+390204.0,48,20,32,74,1
+390211.0,46,17,37,75,2
+390217.0,46,15,39,76,2
+390219.0,51,12,37,78,2
+390222.0,42,23,35,71,1
+390223.0,56,12,32,80,2
+390225.0,43,20,37,73,1
+390226.0,62,7,31,85,4
+390228.0,45,20,35,73,1
+390231.0,45,20,35,74,1
+390233.0,54,11,35,80,2
+390237.0,50,13,37,78,2
+390256.0,49,13,38,77,2
+390258.0,44,18,38,73,1
+390265.0,52,10,38,80,2
+390266.0,50,13,37,78,2
+390267.0,44,23,33,72,1
+390268.0,52,14,34,78,2
+390270.0,45,19,36,74,1
+390272.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390278.0,Not Available,Not Available,Not Available,Not Available,Not Available
+390304.0,49,21,30,75,2
+390307.0,79,1,20,Not Available,Not Available
+390316.0,62,10,28,83,3
+390322.0,78,6,16,90,5
+390323.0,80,4,16,92,5
+390324.0,88,2,10,95,5
+390325.0,82,3,15,93,5
+390326.0,55,11,34,80,2
+390327.0,77,2,21,Not Available,Not Available
+390328.0,56,9,35,81,3
+390329.0,60,9,31,83,3
+390330.0,59,10,31,82,3
+390331.0,77,4,19,Not Available,Not Available
+390332.0,67,7,26,87,4
+390333.0,85,0,15,Not Available,Not Available
+390334.0,74,3,23,90,5
+390335.0,63,7,30,85,4
+390336.0,68,6,26,87,4
+390337.0,67,6,27,87,4
+390338.0,66,8,26,85,4
+390339.0,63,7,30,85,4
+391300.0,56,10,34,82,3
+391301.0,64,7,29,85,4
+391302.0,60,5,35,Not Available,Not Available
+391303.0,70,2,28,Not Available,Not Available
+391304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+391305.0,57,5,38,84,3
+391306.0,53,5,42,Not Available,Not Available
+391307.0,57,5,38,Not Available,Not Available
+391308.0,70,13,17,Not Available,Not Available
+391309.0,54,7,39,Not Available,Not Available
+391312.0,45,9,46,Not Available,Not Available
+391313.0,66,7,27,86,4
+391314.0,65,4,31,87,4
+391315.0,56,8,36,82,3
+391316.0,59,8,33,83,3
+391317.0,70,4,26,89,5
+393302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+393303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+393304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+393307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+393309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400001.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400003.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400004.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400005.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400006.0,63,10,27,84,3
+400007.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400010.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400011.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400012.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400013.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400014.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400015.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400016.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400018.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400019.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400021.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400022.0,67,12,21,84,3
+400032.0,64,15,21,81,3
+400044.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400048.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400061.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400079.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400087.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400098.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400102.0,57,14,29,80,2
+400103.0,58,13,29,80,2
+400104.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400105.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400106.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400109.0,57,12,31,81,3
+400110.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400111.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400112.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400113.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400114.0,62,14,24,81,3
+400115.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400117.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400118.0,56,8,36,83,3
+400120.0,56,10,34,82,3
+400122.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400123.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400124.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400126.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400127.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400128.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400130.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400131.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400132.0,68,9,23,86,4
+400134.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400135.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400136.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400137.0,Not Available,Not Available,Not Available,Not Available,Not Available
+400138.0,Not Available,Not Available,Not Available,Not Available,Not Available
+403301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+410004.0,52,15,33,77,2
+410005.0,63,10,27,84,3
+410006.0,66,9,25,85,4
+410007.0,50,18,32,76,2
+410008.0,58,8,34,83,3
+410009.0,53,15,32,78,2
+410010.0,50,15,35,78,2
+410011.0,40,26,34,69,1
+410012.0,49,20,31,75,2
+410013.0,58,8,34,83,3
+420002.0,48,16,36,76,2
+420004.0,61,10,29,83,3
+420005.0,66,5,29,87,4
+420007.0,62,8,30,84,3
+420009.0,63,7,30,85,4
+420010.0,73,5,22,89,5
+420011.0,77,4,19,Not Available,Not Available
+420015.0,59,8,33,83,3
+420018.0,52,14,34,78,2
+420019.0,56,17,27,Not Available,Not Available
+420020.0,60,11,29,82,3
+420023.0,59,11,30,82,3
+420026.0,62,10,28,83,3
+420027.0,62,8,30,84,3
+420030.0,61,9,30,84,3
+420033.0,58,10,32,82,3
+420036.0,52,16,32,77,2
+420037.0,53,12,35,79,2
+420038.0,61,13,26,82,3
+420043.0,65,8,27,Not Available,Not Available
+420048.0,66,7,27,86,4
+420049.0,61,9,30,84,3
+420051.0,64,8,28,85,4
+420053.0,69,6,25,87,4
+420055.0,65,13,22,82,3
+420065.0,59,10,31,83,3
+420067.0,61,8,31,84,3
+420070.0,60,12,28,82,3
+420071.0,64,8,28,85,4
+420072.0,75,1,24,Not Available,Not Available
+420073.0,68,7,25,87,4
+420078.0,53,11,36,80,2
+420079.0,47,16,37,75,2
+420080.0,42,22,36,71,1
+420082.0,59,13,28,81,3
+420085.0,58,13,29,80,2
+420086.0,69,5,26,88,4
+420087.0,64,7,29,85,4
+420089.0,72,5,23,89,5
+420091.0,61,8,31,84,3
+420098.0,54,13,33,80,2
+420101.0,55,12,33,81,3
+420102.0,63,7,30,85,4
+420103.0,76,4,20,91,5
+420104.0,70,4,26,88,4
+420105.0,67,6,27,87,4
+420106.0,71,6,23,88,4
+420107.0,67,7,26,86,4
+420108.0,67,3,30,Not Available,Not Available
+420109.0,63,7,30,85,4
+420110.0,64,8,28,85,4
+421300.0,81,3,16,Not Available,Not Available
+421301.0,72,7,21,Not Available,Not Available
+421304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+423300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+430005.0,62,7,31,85,4
+430008.0,72,6,22,88,4
+430012.0,66,8,26,86,4
+430014.0,64,9,27,84,3
+430015.0,63,10,27,84,3
+430016.0,58,9,33,82,3
+430027.0,60,10,30,82,3
+430048.0,59,8,33,84,3
+430077.0,48,12,40,78,2
+430084.0,65,14,21,Not Available,Not Available
+430089.0,78,2,20,92,5
+430090.0,84,3,13,93,5
+430091.0,90,1,9,96,5
+430093.0,Not Available,Not Available,Not Available,Not Available,Not Available
+430095.0,68,4,28,88,4
+430097.0,68,6,26,87,4
+430098.0,51,20,29,Not Available,Not Available
+431300.0,73,2,25,90,5
+431301.0,70,0,30,Not Available,Not Available
+431302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431305.0,81,5,14,Not Available,Not Available
+431306.0,85,0,15,Not Available,Not Available
+431307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431308.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431309.0,73,0,27,Not Available,Not Available
+431310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431312.0,76,6,18,Not Available,Not Available
+431313.0,63,3,34,Not Available,Not Available
+431314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431316.0,79,1,20,Not Available,Not Available
+431317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431319.0,65,4,31,Not Available,Not Available
+431320.0,71,8,21,Not Available,Not Available
+431321.0,57,8,35,Not Available,Not Available
+431322.0,72,7,21,Not Available,Not Available
+431323.0,76,6,18,Not Available,Not Available
+431324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431325.0,66,6,28,Not Available,Not Available
+431326.0,72,2,26,Not Available,Not Available
+431327.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431329.0,59,8,33,Not Available,Not Available
+431330.0,65,3,32,Not Available,Not Available
+431331.0,90,0,10,Not Available,Not Available
+431332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431334.0,56,5,39,Not Available,Not Available
+431335.0,64,9,27,85,4
+431336.0,81,3,16,Not Available,Not Available
+431337.0,86,2,12,Not Available,Not Available
+431338.0,76,8,16,Not Available,Not Available
+431339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+431340.0,63,8,29,85,4
+431383.0,Not Available,Not Available,Not Available,Not Available,Not Available
+433300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+440001.0,76,4,20,Not Available,Not Available
+440002.0,62,9,29,84,3
+440003.0,57,8,35,83,3
+440006.0,58,12,30,81,3
+440007.0,87,0,13,98,5
+440008.0,62,10,28,83,3
+440009.0,53,10,37,80,2
+440010.0,82,2,16,Not Available,Not Available
+440011.0,58,8,34,84,3
+440012.0,59,9,32,83,3
+440015.0,59,10,31,82,3
+440016.0,67,9,24,Not Available,Not Available
+440017.0,55,11,34,81,3
+440018.0,66,5,29,87,4
+440020.0,70,8,22,87,4
+440029.0,59,8,33,83,3
+440030.0,55,11,34,81,3
+440031.0,68,6,26,87,4
+440032.0,67,4,29,Not Available,Not Available
+440033.0,67,8,25,86,4
+440034.0,64,7,29,85,4
+440035.0,54,13,33,79,2
+440039.0,56,12,32,81,3
+440046.0,65,9,26,85,4
+440048.0,60,9,31,83,3
+440049.0,65,9,26,85,4
+440050.0,52,15,33,79,2
+440053.0,61,9,30,84,3
+440056.0,59,8,33,83,3
+440057.0,60,10,30,82,3
+440058.0,62,7,31,85,4
+440059.0,58,8,34,83,3
+440060.0,84,1,15,Not Available,Not Available
+440061.0,68,7,25,87,4
+440063.0,49,18,33,75,2
+440065.0,58,10,32,83,3
+440068.0,74,3,23,90,5
+440072.0,65,9,26,84,3
+440073.0,65,7,28,86,4
+440081.0,64,8,28,84,3
+440082.0,55,9,36,82,3
+440084.0,60,7,33,84,3
+440091.0,62,7,31,85,4
+440102.0,69,6,25,88,4
+440104.0,56,14,30,79,2
+440109.0,64,9,27,84,3
+440110.0,43,16,41,75,2
+440111.0,75,4,21,Not Available,Not Available
+440120.0,64,8,28,85,4
+440125.0,62,8,30,84,3
+440130.0,62,7,31,85,4
+440131.0,77,7,16,90,5
+440132.0,71,5,24,88,4
+440137.0,68,6,26,87,4
+440144.0,62,9,29,84,3
+440148.0,74,1,25,Not Available,Not Available
+440150.0,59,8,33,83,3
+440151.0,63,6,31,86,4
+440152.0,56,15,29,80,2
+440153.0,64,9,27,85,4
+440156.0,61,9,30,83,3
+440159.0,Not Available,Not Available,Not Available,Not Available,Not Available
+440161.0,67,4,29,87,4
+440173.0,66,7,27,86,4
+440175.0,62,7,31,85,4
+440176.0,64,8,28,85,4
+440183.0,61,15,24,81,3
+440184.0,70,6,24,87,4
+440185.0,62,10,28,83,3
+440187.0,65,7,28,85,4
+440192.0,76,3,21,92,5
+440193.0,60,10,30,83,3
+440194.0,55,10,35,81,3
+440197.0,66,9,25,85,4
+440200.0,68,17,15,Not Available,Not Available
+440218.0,79,2,19,94,5
+440227.0,63,7,30,85,4
+440228.0,53,14,33,78,2
+440231.0,Not Available,Not Available,Not Available,Not Available,Not Available
+440238.0,Not Available,Not Available,Not Available,Not Available,Not Available
+440239.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441301.0,85,0,15,Not Available,Not Available
+441303.0,78,3,19,Not Available,Not Available
+441304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441305.0,79,3,18,92,5
+441306.0,59,3,38,Not Available,Not Available
+441307.0,72,4,24,89,5
+441309.0,75,9,16,Not Available,Not Available
+441310.0,59,5,36,Not Available,Not Available
+441313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+441323.0,Not Available,Not Available,Not Available,Not Available,Not Available
+443302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+443303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450002.0,52,18,30,76,2
+450007.0,61,5,34,85,4
+450010.0,63,7,30,85,4
+450011.0,61,9,30,83,3
+450015.0,59,10,31,82,3
+450018.0,70,6,24,87,4
+450021.0,60,9,31,83,3
+450023.0,69,7,24,87,4
+450024.0,57,10,33,82,3
+450028.0,56,14,30,79,2
+450029.0,63,10,27,83,3
+450032.0,64,9,27,84,3
+450033.0,55,14,31,79,2
+450034.0,62,9,29,84,3
+450035.0,63,10,27,84,3
+450039.0,46,16,38,76,2
+450040.0,54,11,35,80,2
+450042.0,62,8,30,84,3
+450044.0,78,2,20,92,5
+450046.0,66,10,24,84,3
+450051.0,66,9,25,85,4
+450054.0,59,11,30,82,3
+450055.0,75,2,23,Not Available,Not Available
+450056.0,51,11,38,80,2
+450058.0,56,13,31,80,2
+450064.0,62,7,31,85,4
+450068.0,63,10,27,84,3
+450072.0,61,7,32,84,3
+450079.0,67,7,26,86,4
+450080.0,68,5,27,87,4
+450082.0,60,7,33,84,3
+450083.0,54,13,33,79,2
+450087.0,61,6,33,85,4
+450090.0,63,7,30,85,4
+450092.0,60,9,31,83,3
+450097.0,59,11,30,82,3
+450101.0,70,5,25,88,4
+450102.0,65,7,28,86,4
+450104.0,76,4,20,90,5
+450107.0,57,13,30,80,2
+450108.0,74,3,23,Not Available,Not Available
+450119.0,59,12,29,81,3
+450124.0,62,7,31,85,4
+450128.0,55,14,31,80,2
+450132.0,67,8,25,86,4
+450133.0,54,11,35,81,3
+450135.0,60,10,30,82,3
+450137.0,58,10,32,82,3
+450143.0,72,4,24,Not Available,Not Available
+450144.0,61,9,30,84,3
+450147.0,62,5,33,86,4
+450148.0,65,8,27,85,4
+450152.0,66,8,26,85,4
+450154.0,60,12,28,82,3
+450155.0,68,2,30,Not Available,Not Available
+450162.0,91,2,7,Not Available,Not Available
+450163.0,69,10,21,85,4
+450165.0,80,4,16,92,5
+450176.0,59,9,32,83,3
+450184.0,63,10,27,84,3
+450193.0,56,11,33,81,3
+450194.0,78,5,17,91,5
+450196.0,57,10,33,82,3
+450200.0,64,10,26,84,3
+450203.0,61,9,30,83,3
+450209.0,53,13,34,79,2
+450210.0,79,2,19,Not Available,Not Available
+450211.0,67,9,24,85,4
+450213.0,57,10,33,82,3
+450222.0,64,12,24,83,3
+450229.0,66,8,26,86,4
+450231.0,58,9,33,82,3
+450235.0,60,4,36,Not Available,Not Available
+450236.0,67,6,27,87,4
+450237.0,62,7,31,85,4
+450241.0,77,1,22,Not Available,Not Available
+450253.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450271.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450272.0,58,7,35,83,3
+450289.0,53,16,31,78,2
+450292.0,81,1,18,93,5
+450324.0,60,9,31,83,3
+450330.0,63,11,26,84,3
+450346.0,63,8,29,84,3
+450347.0,60,10,30,83,3
+450351.0,69,4,27,89,5
+450352.0,64,6,30,87,4
+450358.0,67,7,26,86,4
+450369.0,73,3,24,Not Available,Not Available
+450370.0,62,10,28,85,4
+450372.0,74,5,21,89,5
+450379.0,58,10,32,82,3
+450388.0,60,12,28,82,3
+450389.0,64,8,28,84,3
+450395.0,58,6,36,84,3
+450399.0,67,5,28,Not Available,Not Available
+450400.0,89,3,8,Not Available,Not Available
+450403.0,66,8,26,85,4
+450411.0,69,3,28,Not Available,Not Available
+450419.0,56,7,37,83,3
+450422.0,73,3,24,Not Available,Not Available
+450424.0,71,6,23,88,4
+450431.0,64,7,29,85,4
+450447.0,63,10,27,84,3
+450451.0,76,5,19,Not Available,Not Available
+450460.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450462.0,58,12,30,81,3
+450465.0,69,7,24,87,4
+450469.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450475.0,78,1,21,Not Available,Not Available
+450484.0,58,12,30,81,3
+450489.0,63,16,21,Not Available,Not Available
+450498.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450508.0,60,11,29,82,3
+450518.0,64,12,24,83,3
+450537.0,62,9,29,84,3
+450539.0,69,6,25,87,4
+450563.0,64,7,29,85,4
+450565.0,70,5,25,88,4
+450571.0,63,5,32,86,4
+450573.0,76,2,22,Not Available,Not Available
+450584.0,74,5,21,Not Available,Not Available
+450587.0,53,9,38,81,3
+450596.0,60,11,29,82,3
+450597.0,71,1,28,Not Available,Not Available
+450604.0,60,7,33,84,3
+450610.0,62,10,28,83,3
+450617.0,64,10,26,84,3
+450634.0,62,6,32,85,4
+450638.0,56,13,31,80,2
+450639.0,58,8,34,83,3
+450641.0,73,2,25,Not Available,Not Available
+450643.0,65,10,25,84,3
+450644.0,57,11,32,81,3
+450647.0,71,7,22,87,4
+450651.0,67,8,25,86,4
+450653.0,80,3,17,Not Available,Not Available
+450654.0,72,7,21,Not Available,Not Available
+450656.0,62,9,29,84,3
+450658.0,84,2,14,Not Available,Not Available
+450659.0,67,10,23,85,4
+450661.0,63,8,29,84,3
+450662.0,52,20,28,75,2
+450668.0,59,12,29,81,3
+450669.0,65,7,28,85,4
+450670.0,61,9,30,83,3
+450672.0,62,9,29,84,3
+450674.0,58,11,31,82,3
+450675.0,59,14,27,80,2
+450677.0,68,7,25,87,4
+450678.0,64,12,24,83,3
+450684.0,56,13,31,80,2
+450686.0,58,11,31,81,3
+450688.0,58,11,31,82,3
+450690.0,64,5,31,87,4
+450694.0,73,3,24,91,5
+450698.0,84,1,15,Not Available,Not Available
+450702.0,67,6,27,86,4
+450709.0,58,9,33,82,3
+450711.0,63,12,25,82,3
+450713.0,62,9,29,84,3
+450718.0,56,10,34,81,3
+450723.0,67,6,27,87,4
+450730.0,65,11,24,83,3
+450742.0,66,8,26,85,4
+450743.0,64,8,28,85,4
+450747.0,60,9,31,83,3
+450755.0,66,9,25,Not Available,Not Available
+450771.0,63,8,29,84,3
+450774.0,77,3,20,91,5
+450775.0,60,12,28,82,3
+450779.0,67,7,26,86,4
+450788.0,61,11,28,82,3
+450801.0,60,8,32,84,3
+450804.0,86,2,12,94,5
+450808.0,76,3,21,91,5
+450809.0,61,11,28,82,3
+450820.0,68,7,25,87,4
+450822.0,61,12,27,83,3
+450825.0,87,6,7,Not Available,Not Available
+450827.0,76,2,22,92,5
+450828.0,67,9,24,86,4
+450831.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450833.0,82,4,14,Not Available,Not Available
+450834.0,91,1,8,96,5
+450840.0,66,6,28,86,4
+450844.0,65,8,27,85,4
+450847.0,65,7,28,85,4
+450848.0,58,8,34,83,3
+450851.0,72,5,23,89,5
+450853.0,71,7,22,88,4
+450855.0,68,8,24,87,4
+450856.0,82,2,16,93,5
+450860.0,89,0,11,Not Available,Not Available
+450862.0,66,8,26,85,4
+450864.0,74,4,22,90,5
+450865.0,80,3,17,Not Available,Not Available
+450867.0,60,7,33,85,4
+450869.0,59,11,30,82,3
+450871.0,Not Available,Not Available,Not Available,Not Available,Not Available
+450872.0,87,1,12,Not Available,Not Available
+450874.0,71,12,17,84,3
+450875.0,82,2,16,93,5
+450876.0,63,9,28,84,3
+450880.0,78,5,17,91,5
+450883.0,74,11,15,Not Available,Not Available
+450885.0,70,6,24,87,4
+450888.0,87,1,12,Not Available,Not Available
+450889.0,85,5,10,93,5
+450890.0,69,6,25,87,4
+450891.0,83,4,13,93,5
+450893.0,78,3,19,91,5
+451300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451303.0,72,3,25,Not Available,Not Available
+451304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451308.0,77,8,15,Not Available,Not Available
+451309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451311.0,74,3,23,Not Available,Not Available
+451312.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451315.0,87,0,13,Not Available,Not Available
+451316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451319.0,80,5,15,91,5
+451320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451323.0,71,4,25,Not Available,Not Available
+451324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451328.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451329.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451330.0,69,6,25,Not Available,Not Available
+451331.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451332.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451333.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451334.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451335.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451337.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451339.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451341.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451342.0,67,0,33,Not Available,Not Available
+451343.0,81,4,15,Not Available,Not Available
+451344.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451346.0,50,5,45,Not Available,Not Available
+451347.0,83,5,12,Not Available,Not Available
+451348.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451349.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451350.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451351.0,85,1,14,Not Available,Not Available
+451352.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451353.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451354.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451355.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451356.0,82,1,17,Not Available,Not Available
+451358.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451359.0,72,1,27,Not Available,Not Available
+451361.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451362.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451363.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451364.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451365.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451366.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451367.0,87,0,13,Not Available,Not Available
+451369.0,67,6,27,Not Available,Not Available
+451370.0,67,4,29,Not Available,Not Available
+451371.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451372.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451373.0,78,4,18,Not Available,Not Available
+451374.0,70,9,21,Not Available,Not Available
+451375.0,65,7,28,Not Available,Not Available
+451376.0,72,4,24,Not Available,Not Available
+451377.0,78,6,16,Not Available,Not Available
+451378.0,61,5,34,Not Available,Not Available
+451379.0,74,2,24,92,5
+451380.0,77,8,15,Not Available,Not Available
+451381.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451382.0,75,11,14,Not Available,Not Available
+451384.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451385.0,72,4,24,Not Available,Not Available
+451386.0,66,6,28,Not Available,Not Available
+451387.0,69,6,25,88,4
+451389.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451390.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451391.0,64,6,30,Not Available,Not Available
+451392.0,73,2,25,Not Available,Not Available
+451393.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451394.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451395.0,68,4,28,88,4
+451396.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451397.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451398.0,Not Available,Not Available,Not Available,Not Available,Not Available
+451399.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453306.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453316.0,Not Available,Not Available,Not Available,Not Available,Not Available
+453317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+460001.0,64,6,30,86,4
+460003.0,61,6,33,84,3
+460004.0,57,10,33,82,3
+460005.0,45,15,40,76,2
+460006.0,65,5,30,86,4
+460007.0,62,7,31,85,4
+460009.0,63,7,30,85,4
+460010.0,56,10,34,82,3
+460011.0,52,11,37,80,2
+460013.0,62,7,31,85,4
+460014.0,67,4,29,87,4
+460015.0,58,10,32,82,3
+460017.0,64,7,29,86,4
+460019.0,62,7,31,85,4
+460021.0,62,7,31,85,4
+460023.0,56,10,34,81,3
+460026.0,61,10,29,83,3
+460030.0,58,11,31,81,3
+460039.0,63,4,33,Not Available,Not Available
+460041.0,56,11,33,81,3
+460042.0,60,4,36,85,4
+460043.0,59,9,32,Not Available,Not Available
+460044.0,69,5,26,88,4
+460047.0,56,12,32,81,3
+460049.0,79,4,17,Not Available,Not Available
+460051.0,58,10,32,82,3
+460052.0,57,7,36,83,3
+460054.0,74,5,21,Not Available,Not Available
+460057.0,76,3,21,91,5
+460058.0,60,6,34,84,3
+460060.0,69,5,26,87,4
+460061.0,65,7,28,86,4
+460062.0,75,3,22,91,5
+461300.0,68,4,28,Not Available,Not Available
+461301.0,69,3,28,Not Available,Not Available
+461302.0,67,2,31,Not Available,Not Available
+461303.0,59,12,29,Not Available,Not Available
+461304.0,67,6,27,87,4
+461305.0,Not Available,Not Available,Not Available,Not Available,Not Available
+461306.0,62,3,35,Not Available,Not Available
+461307.0,73,2,25,90,5
+461308.0,79,1,20,Not Available,Not Available
+461309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+461310.0,Not Available,Not Available,Not Available,Not Available,Not Available
+461333.0,67,7,26,Not Available,Not Available
+461335.0,Not Available,Not Available,Not Available,Not Available,Not Available
+463301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+470001.0,44,16,40,75,2
+470003.0,56,12,32,80,2
+470005.0,46,14,40,77,2
+470011.0,58,10,32,83,3
+470012.0,50,15,35,77,2
+470024.0,51,14,35,78,2
+471300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+471301.0,62,5,33,86,4
+471302.0,60,8,32,84,3
+471303.0,61,9,30,83,3
+471304.0,52,10,38,80,2
+471305.0,59,3,38,85,4
+471306.0,63,5,32,Not Available,Not Available
+471307.0,40,23,37,71,1
+480001.0,54,15,31,79,2
+480002.0,58,16,26,80,2
+490002.0,66,7,27,86,4
+490004.0,58,9,33,82,3
+490005.0,57,11,32,81,3
+490007.0,60,11,29,82,3
+490009.0,44,15,41,75,2
+490013.0,68,7,25,86,4
+490017.0,55,14,31,79,2
+490018.0,54,10,36,82,3
+490019.0,51,12,37,79,2
+490020.0,60,8,32,84,3
+490021.0,58,10,32,82,3
+490022.0,51,15,34,77,2
+490023.0,55,10,35,81,3
+490024.0,50,12,38,79,2
+490032.0,51,16,33,77,2
+490033.0,68,6,26,87,4
+490037.0,71,4,25,89,5
+490038.0,67,5,28,87,4
+490040.0,53,14,33,79,2
+490041.0,61,10,29,83,3
+490042.0,49,16,35,76,2
+490043.0,67,6,27,87,4
+490044.0,60,9,31,83,3
+490045.0,52,11,37,79,2
+490046.0,68,8,24,86,4
+490048.0,43,20,37,73,1
+490050.0,62,9,29,84,3
+490052.0,64,8,28,85,4
+490053.0,65,6,29,86,4
+490057.0,61,8,31,84,3
+490059.0,53,15,32,78,2
+490060.0,64,9,27,84,3
+490063.0,63,8,29,85,4
+490066.0,59,8,33,83,3
+490067.0,57,12,31,81,3
+490069.0,49,18,33,75,2
+490075.0,57,10,33,82,3
+490077.0,60,8,32,84,3
+490084.0,64,8,28,85,4
+490088.0,64,8,28,85,4
+490089.0,57,13,30,80,2
+490090.0,57,7,36,83,3
+490092.0,67,8,25,86,4
+490093.0,63,8,29,84,3
+490094.0,77,5,18,Not Available,Not Available
+490097.0,70,5,25,Not Available,Not Available
+490098.0,63,10,27,84,3
+490101.0,55,13,32,80,2
+490104.0,Not Available,Not Available,Not Available,Not Available,Not Available
+490107.0,57,11,32,81,3
+490110.0,52,14,34,78,2
+490111.0,62,9,29,84,3
+490112.0,53,15,32,78,2
+490113.0,60,10,30,83,3
+490114.0,62,12,26,Not Available,Not Available
+490115.0,57,6,37,83,3
+490116.0,68,5,27,88,4
+490117.0,64,3,33,Not Available,Not Available
+490118.0,56,10,34,81,3
+490119.0,67,7,26,86,4
+490120.0,51,12,37,79,2
+490122.0,55,18,27,78,2
+490126.0,57,8,35,83,3
+490127.0,72,4,24,90,5
+490130.0,69,3,28,89,5
+490136.0,51,15,34,77,2
+490140.0,58,11,31,82,3
+490141.0,57,12,31,81,3
+490143.0,69,4,27,88,4
+490144.0,66,7,27,86,4
+490145.0,71,6,23,88,4
+490147.0,Not Available,Not Available,Not Available,Not Available,Not Available
+491300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+491302.0,66,5,29,87,4
+491303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+491304.0,56,8,36,82,3
+491305.0,62,6,32,85,4
+491307.0,74,4,22,90,5
+491308.0,45,14,41,75,2
+491309.0,Not Available,Not Available,Not Available,Not Available,Not Available
+493300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+493301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+500002.0,58,10,32,82,3
+500003.0,47,17,36,76,2
+500005.0,57,10,33,82,3
+500007.0,63,7,30,85,4
+500008.0,58,11,31,82,3
+500011.0,47,18,35,75,2
+500014.0,45,19,36,74,1
+500015.0,39,22,39,70,1
+500016.0,56,8,36,82,3
+500019.0,49,12,39,78,2
+500021.0,45,20,35,74,1
+500024.0,50,14,36,78,2
+500025.0,44,15,41,76,2
+500026.0,39,21,40,71,1
+500027.0,49,11,40,79,2
+500030.0,44,18,38,74,1
+500031.0,33,27,40,66,1
+500033.0,57,6,37,83,3
+500036.0,40,24,36,70,1
+500037.0,54,11,35,Not Available,Not Available
+500039.0,54,11,35,80,2
+500041.0,47,14,39,76,2
+500044.0,53,12,35,79,2
+500050.0,43,19,38,73,1
+500051.0,57,9,34,82,3
+500052.0,69,3,28,Not Available,Not Available
+500053.0,51,11,38,79,2
+500054.0,46,15,39,76,2
+500058.0,57,8,35,83,3
+500060.0,43,21,36,72,1
+500064.0,33,30,37,65,1
+500072.0,43,15,42,75,2
+500077.0,57,9,34,82,3
+500079.0,47,19,34,74,1
+500084.0,44,26,30,72,1
+500088.0,60,9,31,83,3
+500108.0,43,15,42,74,1
+500119.0,55,9,36,81,3
+500124.0,56,8,36,82,3
+500129.0,50,15,35,77,2
+500139.0,47,18,35,75,2
+500141.0,52,19,29,76,2
+500150.0,63,7,30,85,4
+500151.0,56,8,36,82,3
+500152.0,60,9,31,83,3
+500154.0,66,5,29,87,4
+501301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501303.0,45,14,41,Not Available,Not Available
+501304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501305.0,65,3,32,Not Available,Not Available
+501307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501308.0,56,5,39,Not Available,Not Available
+501309.0,68,4,28,Not Available,Not Available
+501310.0,64,7,29,86,4
+501311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501312.0,58,10,32,82,3
+501313.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501314.0,62,2,36,Not Available,Not Available
+501315.0,63,0,37,Not Available,Not Available
+501316.0,65,3,32,Not Available,Not Available
+501317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501318.0,65,10,25,Not Available,Not Available
+501319.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501321.0,49,2,49,Not Available,Not Available
+501322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501323.0,54,7,39,82,3
+501324.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501325.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501326.0,72,4,24,Not Available,Not Available
+501327.0,68,4,28,Not Available,Not Available
+501328.0,56,10,34,82,3
+501329.0,58,10,32,Not Available,Not Available
+501330.0,50,12,38,80,2
+501331.0,65,4,31,87,4
+501332.0,67,6,27,86,4
+501333.0,64,7,29,86,4
+501334.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501335.0,53,11,36,81,3
+501336.0,60,6,34,84,3
+501337.0,65,5,30,86,4
+501338.0,Not Available,Not Available,Not Available,Not Available,Not Available
+501339.0,66,5,29,87,4
+501340.0,Not Available,Not Available,Not Available,Not Available,Not Available
+503300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+503301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+503302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+510001.0,50,13,37,78,2
+510002.0,55,13,32,80,2
+510006.0,55,12,33,80,2
+510007.0,49,12,39,78,2
+510008.0,49,16,35,76,2
+510012.0,48,11,41,78,2
+510013.0,51,12,37,79,2
+510022.0,53,13,34,79,2
+510023.0,37,30,33,67,1
+510024.0,59,8,33,83,3
+510029.0,50,13,37,78,2
+510030.0,51,11,38,79,2
+510031.0,68,7,25,Not Available,Not Available
+510038.0,55,11,34,81,3
+510046.0,53,16,31,78,2
+510048.0,57,13,30,80,2
+510050.0,56,8,36,83,3
+510055.0,65,6,29,86,4
+510058.0,46,14,40,76,2
+510062.0,50,22,28,73,1
+510070.0,46,17,37,75,2
+510072.0,57,9,34,82,3
+510086.0,78,1,21,Not Available,Not Available
+510091.0,78,6,16,Not Available,Not Available
+510093.0,80,4,16,Not Available,Not Available
+511300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511304.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511306.0,60,9,31,Not Available,Not Available
+511307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511308.0,64,8,28,Not Available,Not Available
+511309.0,78,2,20,92,5
+511310.0,62,7,31,Not Available,Not Available
+511311.0,74,2,24,Not Available,Not Available
+511312.0,72,8,20,Not Available,Not Available
+511313.0,75,1,24,93,5
+511314.0,68,6,26,Not Available,Not Available
+511315.0,58,6,36,84,3
+511316.0,68,3,29,88,4
+511317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511318.0,Not Available,Not Available,Not Available,Not Available,Not Available
+511319.0,51,12,37,79,2
+511320.0,67,5,28,87,4
+511321.0,62,6,32,85,4
+511322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+520002.0,56,10,34,82,3
+520004.0,61,7,32,84,3
+520008.0,66,7,27,86,4
+520009.0,63,7,30,85,4
+520011.0,57,9,34,83,3
+520019.0,51,12,37,79,2
+520021.0,53,11,36,80,2
+520028.0,64,7,29,85,4
+520030.0,57,6,37,84,3
+520033.0,70,3,27,89,5
+520034.0,64,7,29,85,4
+520035.0,71,5,24,88,4
+520037.0,54,11,35,80,2
+520038.0,71,3,26,89,5
+520041.0,62,7,31,86,4
+520044.0,69,3,28,88,4
+520045.0,53,11,36,80,2
+520049.0,59,10,31,82,3
+520051.0,60,12,28,82,3
+520057.0,71,4,25,89,5
+520059.0,54,12,34,80,2
+520062.0,65,5,30,87,4
+520063.0,50,12,38,79,2
+520066.0,50,12,38,78,2
+520070.0,62,9,29,83,3
+520071.0,61,5,34,85,4
+520075.0,64,7,29,85,4
+520076.0,68,3,29,88,4
+520078.0,55,11,34,82,3
+520083.0,58,9,33,83,3
+520087.0,65,6,29,86,4
+520088.0,66,6,28,86,4
+520089.0,65,5,30,86,4
+520091.0,63,6,31,86,4
+520095.0,72,5,23,89,5
+520096.0,50,17,33,77,2
+520097.0,58,9,33,83,3
+520098.0,62,8,30,84,3
+520100.0,47,15,38,76,2
+520102.0,58,9,33,83,3
+520103.0,52,10,38,80,2
+520107.0,55,8,37,82,3
+520109.0,51,11,38,80,2
+520113.0,70,4,26,88,4
+520116.0,64,5,31,86,4
+520136.0,58,11,31,82,3
+520138.0,50,13,37,78,2
+520139.0,56,11,33,81,3
+520160.0,59,9,32,83,3
+520177.0,59,11,30,82,3
+520189.0,59,8,33,83,3
+520193.0,66,6,28,86,4
+520194.0,86,2,12,94,5
+520196.0,91,1,8,97,5
+520198.0,63,9,28,84,3
+520202.0,59,9,32,83,3
+520205.0,78,6,16,90,5
+520206.0,63,8,29,85,4
+520207.0,58,9,33,82,3
+520208.0,65,4,31,87,4
+520210.0,62,10,28,83,3
+520212.0,67,8,25,86,4
+520213.0,85,3,12,94,5
+520214.0,82,3,15,Not Available,Not Available
+520215.0,76,2,22,Not Available,Not Available
+521300.0,77,7,16,Not Available,Not Available
+521302.0,68,3,29,Not Available,Not Available
+521303.0,65,8,27,Not Available,Not Available
+521304.0,86,0,14,Not Available,Not Available
+521305.0,62,10,28,Not Available,Not Available
+521307.0,Not Available,Not Available,Not Available,Not Available,Not Available
+521308.0,67,3,30,88,4
+521309.0,75,4,21,Not Available,Not Available
+521310.0,62,11,27,Not Available,Not Available
+521311.0,Not Available,Not Available,Not Available,Not Available,Not Available
+521312.0,79,2,19,Not Available,Not Available
+521313.0,66,11,23,Not Available,Not Available
+521314.0,71,1,28,Not Available,Not Available
+521315.0,67,5,28,87,4
+521316.0,66,7,27,Not Available,Not Available
+521317.0,Not Available,Not Available,Not Available,Not Available,Not Available
+521318.0,71,5,24,Not Available,Not Available
+521319.0,76,0,24,Not Available,Not Available
+521320.0,68,4,28,88,4
+521321.0,82,1,17,94,5
+521322.0,65,8,27,Not Available,Not Available
+521323.0,67,9,24,Not Available,Not Available
+521324.0,67,3,30,89,5
+521325.0,57,5,38,Not Available,Not Available
+521326.0,72,8,20,88,4
+521327.0,76,2,22,91,5
+521328.0,77,3,20,Not Available,Not Available
+521329.0,59,9,32,82,3
+521330.0,63,5,32,86,4
+521331.0,90,0,10,Not Available,Not Available
+521332.0,84,5,11,Not Available,Not Available
+521333.0,71,4,25,89,5
+521334.0,65,6,29,86,4
+521335.0,70,5,25,88,4
+521336.0,73,4,23,90,5
+521337.0,65,6,29,86,4
+521338.0,77,3,20,91,5
+521339.0,62,8,30,Not Available,Not Available
+521340.0,65,3,32,87,4
+521341.0,79,2,19,92,5
+521342.0,80,6,14,Not Available,Not Available
+521343.0,80,3,17,92,5
+521344.0,64,9,27,Not Available,Not Available
+521345.0,71,2,27,89,5
+521346.0,71,3,26,89,5
+521347.0,64,5,31,86,4
+521348.0,72,4,24,89,5
+521349.0,59,4,37,85,4
+521350.0,67,4,29,89,5
+521351.0,79,3,18,92,5
+521352.0,80,5,15,92,5
+521353.0,79,4,17,Not Available,Not Available
+521354.0,72,4,24,89,5
+521355.0,57,9,34,82,3
+521356.0,68,4,28,Not Available,Not Available
+521357.0,72,5,23,89,5
+521358.0,72,3,25,90,5
+521359.0,64,5,31,86,4
+523300.0,Not Available,Not Available,Not Available,Not Available,Not Available
+523302.0,Not Available,Not Available,Not Available,Not Available,Not Available
+530002.0,69,5,26,88,4
+530006.0,57,6,37,84,3
+530008.0,57,8,35,82,3
+530011.0,62,6,32,85,4
+530012.0,52,14,34,79,2
+530014.0,63,8,29,85,4
+530015.0,69,5,26,88,4
+530025.0,75,4,21,90,5
+530032.0,73,5,22,Not Available,Not Available
+530034.0,69,5,26,Not Available,Not Available
+530037.0,Not Available,Not Available,Not Available,Not Available,Not Available
+531301.0,Not Available,Not Available,Not Available,Not Available,Not Available
+531302.0,76,6,18,90,5
+531303.0,Not Available,Not Available,Not Available,Not Available,Not Available
+531304.0,54,7,39,Not Available,Not Available
+531305.0,68,4,28,Not Available,Not Available
+531306.0,71,0,29,Not Available,Not Available
+531307.0,47,11,42,Not Available,Not Available
+531308.0,52,12,36,Not Available,Not Available
+531309.0,78,8,14,Not Available,Not Available
+531310.0,64,8,28,84,3
+531311.0,62,13,25,Not Available,Not Available
+531312.0,63,6,31,85,4
+531313.0,75,2,23,91,5
+531314.0,53,11,36,Not Available,Not Available
+531315.0,Not Available,Not Available,Not Available,Not Available,Not Available
+531316.0,61,5,34,Not Available,Not Available
+640001.0,Not Available,Not Available,Not Available,Not Available,Not Available
+650001.0,Not Available,Not Available,Not Available,Not Available,Not Available
+650003.0,Not Available,Not Available,Not Available,Not Available,Not Available
+660001.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670005.0,83,6,11,92,5
+670006.0,82,2,16,93,5
+670008.0,74,4,22,90,5
+670010.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670023.0,64,7,29,85,4
+670025.0,74,3,23,90,5
+670031.0,60,8,32,84,3
+670034.0,64,9,27,85,4
+670041.0,58,9,33,83,3
+670043.0,62,10,28,84,3
+670044.0,67,7,26,86,4
+670047.0,55,14,31,79,2
+670049.0,67,8,25,85,4
+670053.0,60,13,27,82,3
+670054.0,88,2,10,95,5
+670055.0,62,11,27,83,3
+670056.0,61,9,30,84,3
+670059.0,90,2,8,95,5
+670060.0,50,15,35,77,2
+670062.0,86,0,14,Not Available,Not Available
+670067.0,75,5,20,90,5
+670068.0,64,6,30,86,4
+670069.0,79,1,20,93,5
+670071.0,65,8,27,86,4
+670073.0,83,2,15,94,5
+670075.0,66,7,27,86,4
+670076.0,82,3,15,93,5
+670077.0,66,7,27,86,4
+670078.0,85,5,10,93,5
+670080.0,73,5,22,89,5
+670082.0,67,7,26,86,4
+670085.0,64,6,30,86,4
+670088.0,67,5,28,87,4
+670090.0,57,22,21,Not Available,Not Available
+670093.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670098.0,72,5,23,89,5
+670102.0,82,2,16,Not Available,Not Available
+670103.0,65,5,30,86,4
+670106.0,69,8,23,86,4
+670107.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670108.0,67,5,28,87,4
+670109.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670112.0,85,2,13,94,5
+670115.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670120.0,66,9,25,85,4
+670121.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670122.0,66,6,28,86,4
+670124.0,77,5,18,Not Available,Not Available
+670125.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670128.0,74,3,23,90,5
+670131.0,87,2,11,Not Available,Not Available
+670132.0,79,3,18,Not Available,Not Available
+670133.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670134.0,95,1,4,Not Available,Not Available
+670135.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670136.0,80,8,12,Not Available,Not Available
+670143.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670259.0,92,0,8,Not Available,Not Available
+670260.0,78,5,17,91,5
+670265.0,83,0,17,94,5
+670266.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670267.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670280.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670285.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670300.0,71,6,23,88,4
+670309.0,63,10,27,84,3
+670314.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670320.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670321.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670322.0,Not Available,Not Available,Not Available,Not Available,Not Available
+670323.0,Not Available,Not Available,Not Available,Not Available,Not Available
+671300.0,80,3,17,Not Available,Not Available
+671301.0,Not Available,Not Available,Not Available,Not Available,Not Available

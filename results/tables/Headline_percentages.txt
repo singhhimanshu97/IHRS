@@ -1,0 +1,7 @@
+Quantity	Value
+Treatment_cost_reduction_vs_TCSM_(%)	-7.152641715100316
+Treatment_cost_reduction_vs_FCFS_(%)	3.047103419872097
+Total_cost_reduction_vs_TCSM_(%)	24.39174139033876
+Total_cost_reduction_vs_FCFS_(%)	30.257261133542308
+Total_cost_increase_without_EEHRP_(Case_1)_(%)	1.6521349693572063
+Total_cost_increase_without_FVBSP_(Case_2)_(%)	2.0230868072962416
