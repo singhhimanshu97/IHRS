@@ -1,4 +1,4 @@
-"""Hospital rating prediction: Figs. 6, 7a, 7b, 8a, 8b (all models) and Fig. 9 (SHAP)."""
+"""Hospital rating prediction: Figs. 5b, 6a, 6b, 7a, 7b (all models) and Fig. 8 (SHAP)."""
 import numpy as np
 import pandas as pd
 
@@ -12,7 +12,7 @@ FIGURES = {"MAPE": "MAPE", "R2": "R2", "RMSE": "RMSE", "ExplainedVariance": "Exp
 
 
 def shap_values(eehrp, idx):
-    """Fig. 9: TreeSHAP values of the random forest of EEHRP on the test hospitals.
+    """Fig. 8: TreeSHAP values of the random forest of EEHRP on the test hospitals.
 
     SHAP.txt has the mean absolute value of each feature, SHAP_values.txt every point of the plot.
     """

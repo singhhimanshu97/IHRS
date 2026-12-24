@@ -13,11 +13,11 @@ import time
 from pathlib import Path
 
 STEPS = {
-    "rating": ("Figs. 6-9: rating models and SHAP", "experiments.rating_comparison"),
+    "rating": ("Figs. 5b, 6-8: rating models and SHAP", "experiments.rating_comparison"),
     "rating_robustness": ("Tables 5-6: EEHRP robustness", "experiments.rating_robustness"),
-    "rating_latency": ("Fig. 10a: latency and MAE", "experiments.rating_latency"),
-    "severity": ("Figs. 10b, 11, 12 and Tables 7-8: FVBSP", "experiments.severity"),
-    "recommendation": ("Figs. 3-5 and Table 4: CHR", "experiments.recommendation"),
+    "rating_latency": ("Fig. 9a: latency and MAE", "experiments.rating_latency"),
+    "severity": ("Figs. 9b, 10, 11 and Tables 7-8: FVBSP", "experiments.severity"),
+    "recommendation": ("Figs. 3-4, 5a and Table 4: CHR", "experiments.recommendation"),
 }
 
 

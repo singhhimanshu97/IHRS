@@ -1,4 +1,4 @@
-"""Hospital recommendation: Figs. 3a, 3b, 4a, 4b, 5 and Table 4."""
+"""Hospital recommendation: Figs. 3a, 3b, 4a, 4b, 5a and Table 4."""
 import copy
 
 import numpy as np
@@ -80,7 +80,7 @@ def confidence_intervals(cfg: Config, cm: CostModel):
 
 
 def distance_threshold(cfg: Config, sc):
-    """Fig. 5: average total cost per patient (Eq. 13) for different threshold distances Th_dist."""
+    """Fig. 5a: average total cost per patient (Eq. 13) for different threshold distances Th_dist."""
     pts = np.arange(max(cfg.rec.patient_counts))
     rows, assigned = [], []
     for th in cfg.rec.threshold_grid:

@@ -1,4 +1,4 @@
-"""BASELINE - hospital-side FedAvg for rating prediction (Fig. 10a).
+"""BASELINE - hospital-side FedAvg for rating prediction (Fig. 9a).
 
 Hospitals are grouped into clients by US state (regional, non-IID data). A
 fixed number of randomly chosen clients upload model weights in each round.

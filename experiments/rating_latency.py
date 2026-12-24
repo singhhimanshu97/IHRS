@@ -1,4 +1,4 @@
-"""Fig. 10a: latency and MAE vs. number of hospitals for EEHRP and FedAvg.
+"""Fig. 9a: latency and MAE vs. number of hospitals for EEHRP and FedAvg.
 
 EEHRP is centralised: every hospital sends its full HCAHPS record to the cloud over the wired
 link. FedAvg sends only model weights from a fixed number of hospital clients per round.

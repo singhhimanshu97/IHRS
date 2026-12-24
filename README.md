@@ -20,7 +20,7 @@ IHRS predicts hospital star ratings, predicts patient severity, and assigns pati
 ## Run the experiments
 
 ```bash
-git clone https://github.com/singhhimanshu97/IHRS
+git clone https://github.com/singhhimanshu97/IHRS.git
 cd IHRS
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
@@ -34,11 +34,11 @@ No GPU is needed. The times are for a 2-core CPU with 8 GB of memory. The pinned
 
 | Command | Results |
 |---|---|
-| `python run_all.py --only rating` | Figs. 6, 7, 8, 9 |
+| `python run_all.py --only rating` | Figs. 5b, 6, 7, 8 |
 | `python run_all.py --only rating_robustness` | Tables 5, 6 |
-| `python run_all.py --only rating_latency` | Fig. 10a |
-| `python run_all.py --only severity` | Figs. 10b, 11, 12, Tables 7, 8 |
-| `python run_all.py --only recommendation` | Figs. 3, 4, 5, Table 4 |
+| `python run_all.py --only rating_latency` | Fig. 9a |
+| `python run_all.py --only severity` | Figs. 9b, 10, 11, Tables 7, 8 |
+| `python run_all.py --only recommendation` | Figs. 3, 4, 5a, Table 4 |
 
 Other options: `--seed 1` changes the random seed, `--out folder` the output folder, and `--seizure-task binary` uses
 seizure vs. non-seizure labels instead of the five severity classes.
@@ -50,15 +50,15 @@ The results are numbers in tab-separated text files; no plots are drawn. The num
 
 | Paper | File name | Paper | File name |
 |---|---|---|---|
-| Fig. 3a | `Treatment_cost` | Fig. 8b | `MAE` |
-| Fig. 3b | `Patients_ratings` | Fig. 9 | `SHAP`, `SHAP_values` |
-| Fig. 4a | `Total_cost` | Fig. 10a | `Latency_MAE` |
-| Fig. 4b | `Ablation_total_cost`, `Ablation_increase` | Fig. 10b | `FVBSP_noise` |
-| Fig. 5 | `Distance_threshold` | Fig. 11a | `Balanced_accuracy_SMOTE` |
-| Fig. 6 | `MAPE` | Fig. 11b | `Loss_SMOTE` |
-| Fig. 7a | `R2` | Fig. 12a | `FVBSP_seizure` |
-| Fig. 7b | `RMSE` | Fig. 12b | `FVBSP_fetal` |
-| Fig. 8a | `Explained_variance` | Tables 4-8 | `Table4_...` to `Table8_...` |
+| Fig. 3a | `Treatment_cost` | Fig. 7b | `MAE` |
+| Fig. 3b | `Patients_ratings` | Fig. 8 | `SHAP`, `SHAP_values` |
+| Fig. 4a | `Total_cost` | Fig. 9a | `Latency_MAE` |
+| Fig. 4b | `Ablation_total_cost`, `Ablation_increase` | Fig. 9b | `FVBSP_noise` |
+| Fig. 5a | `Distance_threshold` | Fig. 10a | `Balanced_accuracy_SMOTE` |
+| Fig. 5b | `MAPE` | Fig. 10b | `Loss_SMOTE` |
+| Fig. 6a | `R2` | Fig. 11a | `FVBSP_seizure` |
+| Fig. 6b | `RMSE` | Fig. 11b | `FVBSP_fetal` |
+| Fig. 7a | `Explained_variance` | Tables 4-8 | `Table4_...` to `Table8_...` |
 
 Other values quoted in the text are in `Headline_percentages`, `Consultation_time_minutes`,
 `Assigned_patients` and `Assigned_patients_vs_threshold`. `Accuracy_SMOTE` is an additional result. In the text files CHR is called `Proposed`.

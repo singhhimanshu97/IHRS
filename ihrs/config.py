@@ -43,7 +43,7 @@ class RatingConfig:
     # Robustness studies (Tables 5 and 6)
     fractions: tuple = (0.2, 0.4, 0.6, 0.8, 1.0)
     noise_std_max: float = 1.0           # Gaussian noise sigma ~ U(0, 1)
-    # Hospital-side FedAvg baseline (Fig. 10a)
+    # Hospital-side FedAvg baseline (Fig. 9a)
     fl_hospital_clients: int = 20
     fl_selected_clients: int = 5
     fl_rounds: int = 40
@@ -59,7 +59,7 @@ class SeverityConfig:
     test_size: float = 0.20
     num_clients: int = 50                # P patients taking part in training
     global_rounds: int = 20              # N
-    local_epochs: int = 5                # E   (20 x 5 = 100 "rounds" of Fig. 11)
+    local_epochs: int = 5                # E   (20 x 5 = 100 "rounds" of Fig. 10)
     batch_size: int = 32                 # B
     lr: float = 0.01                     # eta
     momentum: float = 0.9
@@ -86,7 +86,7 @@ class SeverityConfig:
 @dataclass
 class RecommenderConfig:
     dist_threshold_km: float = 50.0      # Th_dist, constraint (13c)
-    threshold_grid: tuple = (25.0, 50.0, 75.0, 100.0)   # Fig. 5
+    threshold_grid: tuple = (25.0, 50.0, 75.0, 100.0)   # Fig. 5a
     capacity: int = 30                   # K_h^max, constraint (13a)
     patient_counts: tuple = (250, 500, 750, 1000, 1330)
     samples_per_patient: int = 5         # I in Eq. (11)
@@ -107,7 +107,7 @@ class RecommenderConfig:
 
 
 # --------------------------------------------------------------------------
-# 5G uplink model (Sec. 5.1) used for latency in Fig. 10a and Table 8
+# 5G uplink model (Sec. 5.1) used for latency in Fig. 9a and Table 8
 # --------------------------------------------------------------------------
 @dataclass
 class NetworkConfig:

@@ -20,7 +20,7 @@ Data split: 80 % training, 20 % test (3,692 / 923 hospitals). Inputs are standar
 | XGBoost | 100 trees, library defaults otherwise |
 | KNN | k = 5 |
 | RF | 100 trees |
-| FedAvg (Fig. 10a) | MLP 32-16-1, 20 clients (hospitals grouped by state), 5 random clients per round, 40 rounds, 5 local epochs, SGD, learning rate 0.01, momentum 0.9, batch 32 |
+| FedAvg (Fig. 9a) | MLP 32-16-1, 20 clients (hospitals grouped by state), 5 random clients per round, 40 rounds, 5 local epochs, SGD, learning rate 0.01, momentum 0.9, batch 32 |
 
 ## Patient severity prediction
 

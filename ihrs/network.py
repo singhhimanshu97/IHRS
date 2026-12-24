@@ -1,4 +1,4 @@
-"""5G uplink model used for the latency results (Fig. 10a, Table 8).
+"""5G uplink model used for the latency results (Fig. 9a, Table 8).
 
 Parameters follow Sec. 5.1: 90 MHz total bandwidth shared equally, 23-30 dBm
 transmit power, noise power 1e-12 W, at least 200 kHz per patient. Path loss

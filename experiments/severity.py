@@ -1,4 +1,4 @@
-"""Patient severity prediction: Figs. 10b, 11a, 11b, 12a, 12b and Tables 7, 8."""
+"""Patient severity prediction: Figs. 9b, 10a, 10b, 11a, 11b and Tables 7, 8."""
 import numpy as np
 import pandas as pd
 
@@ -19,7 +19,7 @@ def _save_metrics(res: dict, name: str):
 
 
 def comparison(cfg: Config):
-    """Fig. 12a (epileptic seizure) and Fig. 12b (fetal health)."""
+    """Fig. 11a (epileptic seizure) and Fig. 11b (fetal health)."""
     sc = cfg.severity
     X, y = load_seizure(sc.seizure_task)
     _save_metrics(evaluate_all(prepare(X, y, sc, seed=cfg.seed), sc, cfg.seed), "FVBSP_seizure")
@@ -28,14 +28,14 @@ def comparison(cfg: Config):
 
 
 def noise(cfg: Config):
-    """Fig. 10b: Gaussian noise (sigma ~ U(0, 1) per sample) on the fetal health training data."""
+    """Fig. 9b: Gaussian noise (sigma ~ U(0, 1) per sample) on the fetal health training data."""
     sc = cfg.severity
     X, y = load_fetal()
     _save_metrics(evaluate_all(prepare(X, y, sc, seed=cfg.seed, smote=sc.use_smote, noise=True), sc, cfg.seed), "FVBSP_noise")
 
 
 def smote(cfg: Config):
-    """Figs. 11a, 11b: balanced accuracy and loss of the FVBSP global model, with and without SMOTE."""
+    """Figs. 10a, 10b: balanced accuracy and loss of the FVBSP global model, with and without SMOTE."""
     sc = cfg.severity
     X, y = load_fetal()
     curves = {label: FVBSP(sc, cfg.seed).fit(prepare(X, y, sc, seed=cfg.seed, smote=use), track=True).history

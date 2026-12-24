@@ -113,7 +113,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 1000 | 0.3796 | 0.3710 | 0.6991 | 8451.62 | 0.3609 |
 | 1330 | 0.3857 | 0.3690 | 0.6991 | 11482.41 | 0.3561 |
 
-### Rating models, all metrics (data of Figs. 6-8)
+### Rating models, all metrics (data of Figs. 5b, 6, 7)
 
 | Model | R2 | RMSE | MAE | MAPE | ExplainedVariance |
 |---|---|---|---|---|---|
@@ -218,7 +218,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 1000 | 1.8352 | 2.1273 |
 | 1330 | 1.6437 | 2.0869 |
 
-### Fig. 5. Average total cost vs. threshold distance
+### Fig. 5a. Average total cost vs. threshold distance
 
 | Threshold_km | Proposed | TCSM | FCFS |
 |---|---|---|---|
@@ -227,7 +227,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 75 | 340.05 | 470.38 | 526.04 |
 | 100 | 324.26 | 464.75 | 537.41 |
 
-### Fig. 6. MAPE of the rating models
+### Fig. 5b. MAPE of the rating models
 
 | Model | MAPE |
 |---|---|
@@ -239,7 +239,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | TFNN | 7.04 |
 | RF | 6.63 |
 
-### Fig. 7a. R² of the rating models
+### Fig. 6a. R² of the rating models
 
 | Model | R2 |
 |---|---|
@@ -251,7 +251,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | TFNN | 0.8632 |
 | RF | 0.8418 |
 
-### Fig. 7b. RMSE of the rating models
+### Fig. 6b. RMSE of the rating models
 
 | Model | RMSE |
 |---|---|
@@ -263,7 +263,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | TFNN | 0.3069 |
 | RF | 0.3299 |
 
-### Fig. 8a. Explained variance of the rating models
+### Fig. 7a. Explained variance of the rating models
 
 | Model | ExplainedVariance |
 |---|---|
@@ -275,7 +275,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | TFNN | 0.8634 |
 | RF | 0.8425 |
 
-### Fig. 8b. MAE of the rating models
+### Fig. 7b. MAE of the rating models
 
 | Model | MAE |
 |---|---|
@@ -287,7 +287,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | TFNN | 0.1915 |
 | RF | 0.1808 |
 
-### Fig. 9. SHAP analysis of the hospital input features
+### Fig. 8. SHAP analysis of the hospital input features
 
 | Feature | Mean_abs_SHAP |
 |---|---|
@@ -301,7 +301,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | Medication_Rating | 0.0166 |
 | Doctors_Rating | 0.0152 |
 
-### Fig. 10a. Latency and MAE vs. number of hospitals
+### Fig. 9a. Latency and MAE vs. number of hospitals
 
 | Hospitals | FedAvg_MAE | EEHRP_MAE | FedAvg_latency_ms | EEHRP_latency_ms | FedAvg_total_latency_ms | FedAvg_latency_log2_ms | EEHRP_latency_log2_ms |
 |---|---|---|---|---|---|---|---|
@@ -310,7 +310,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 3000 | 0.2143 | 0.1618 | 1.3840 | 73.9200 | 55.3600 | 0.4688 | 6.2079 |
 | 4615 | 0.2115 | 0.1541 | 1.3840 | 113.71 | 55.3600 | 0.4688 | 6.8293 |
 
-### Fig. 10b. Severity models on noisy fetal data
+### Fig. 9b. Severity models on noisy fetal data
 
 | Metric | FVBSP | DeepRF | FedAvg | MuPFL |
 |---|---|---|---|---|
@@ -319,7 +319,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | Recall | 0.8850 | 0.8685 | 0.8568 | 0.8474 |
 | F1_Score | 0.8888 | 0.8767 | 0.8681 | 0.8606 |
 
-### Fig. 11a. Balanced accuracy vs. rounds
+### Fig. 10a. Balanced accuracy vs. rounds
 
 | Rounds | After_applying_SMOTE | Before_applying_SMOTE |
 |---|---|---|
@@ -344,7 +344,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 95 | 83.5184 | 73.6604 |
 | 100 | 82.5660 | 73.7234 |
 
-### Fig. 11b. Loss vs. rounds
+### Fig. 10b. Loss vs. rounds
 
 | Rounds | After_applying_SMOTE | Before_applying_SMOTE |
 |---|---|---|
@@ -369,7 +369,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | 95 | 0.3145 | 0.3011 |
 | 100 | 0.3135 | 0.2994 |
 
-### Fig. 12a. Severity models on the seizure data
+### Fig. 11a. Severity models on the seizure data
 
 | Metric | FVBSP | DeepRF | FedAvg | MuPFL |
 |---|---|---|---|---|
@@ -378,7 +378,7 @@ Written by `run_all.py` from the text files in `figure_data/` and `tables/`.
 | Recall | 0.7057 | 0.5596 | 0.5261 | 0.5735 |
 | F1_Score | 0.7078 | 0.5583 | 0.5247 | 0.5524 |
 
-### Fig. 12b. Severity models on the fetal data
+### Fig. 11b. Severity models on the fetal data
 
 | Metric | FVBSP | DeepRF | FedAvg | MuPFL |
 |---|---|---|---|---|
