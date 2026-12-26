@@ -2,16 +2,16 @@
 
 Code, data and results for
 
-> **Intelligent Hospital Recommendation System using Federated Ensemble Learning and Cost-optimal Matching**
+> Intelligent Hospital Recommendation System using Federated Ensemble Learning and Cost-based Matching
 > [Himanshu Singh](https://scholar.google.com/citations?user=tCCF5r0AAAAJ&hl=en), [Ajay Pratap](https://iitbhu.ac.in/dept/cse/people/ajaycse), [Sajal K. Das](https://scholar.google.com/citations?user=mbaG-mQAAAAJ&hl=en)
 
 IHRS predicts hospital star ratings, predicts patient severity, and assigns patients to hospitals at minimum total cost.
 
 | Part | Proposed | Baselines |
 |---|---|---|
-| Hospital rating (Alg. 1) | **EEHRP** `ihrs/rating/eehrp.py` | 1D CNN, SCNN, TFNN, XGBoost, KNN, RF `ihrs/rating/baselines.py`; FedAvg `ihrs/rating/fedavg.py` |
-| Patient severity (Alg. 2) | **FVBSP** `ihrs/severity/fvbsp.py` | FedAvg, MuPFL, DeepRF `ihrs/severity/baselines.py` |
-| Hospital recommendation (Alg. 3) | **CHR** `ihrs/recommendation/chr.py` | TCSM, FCFS `ihrs/recommendation/baselines.py` |
+| Hospital rating (Alg. 1) | EEHRP `ihrs/rating/eehrp.py` | 1D CNN, SCNN, TFNN, XGBoost, KNN, RF `ihrs/rating/baselines.py`; FedAvg `ihrs/rating/fedavg.py` |
+| Patient severity (Alg. 2) | FVBSP `ihrs/severity/fvbsp.py` | FedAvg, MuPFL, DeepRF `ihrs/severity/baselines.py` |
+| Hospital recommendation (Alg. 3) | CHR `ihrs/recommendation/chr.py` | TCSM, FCFS `ihrs/recommendation/baselines.py` |
 
 * All results on one page: [`results/RESULTS.md`](results/RESULTS.md)
 * All hyperparameters: [`docs/HYPERPARAMETERS.md`](docs/HYPERPARAMETERS.md) (set in `ihrs/config.py`)
@@ -85,16 +85,16 @@ scripts/              preparation of the Medicare files
 
 ## Implementation notes
 
-* **Inputs of the rating models.** The baselines use the 9 HCAHPS feature ratings. EEHRP predicts these ratings from
+* Inputs of the rating models. The baselines use the 9 HCAHPS feature ratings. EEHRP predicts these ratings from
   the HCAHPS sub-questions first and passes its predictions to the random forest. For the recommendation study every
   hospital gets a rating from a model that was not trained on it (5-fold out-of-fold prediction).
-* **FVBSP.** The federated network is trained on the patients' local data. The gradient boosting model, like the
+* FVBSP. The federated network is trained on the patients' local data. The gradient boosting model, like the
   random forest of DeepRF and SMOTE, is fitted on the pooled training set in this simulation. The two predictions are
   combined by voting; if they disagree, the more confident one is used.
-* **Metrics.** Precision, recall and F1 are weighted by class size, so recall equals accuracy.
-* **MuPFL and TCSM** are our own implementations of the cited methods. For TCSM only the allocation rule (lowest
+* Metrics. Precision, recall and F1 are weighted by class size, so recall equals accuracy.
+* MuPFL and TCSM are our own implementations of the cited methods. For TCSM only the allocation rule (lowest
   treatment cost wins) is simulated; payments do not enter the cost model.
-* **Evaluation of the recommendation.** Each method decides with predicted ratings and severities. All assignments
+* Evaluation of the recommendation. Each method decides with predicted ratings and severities. All assignments
   are then scored with the official HCAHPS rating and the true severity.
 
 ## Reproducibility
@@ -106,7 +106,7 @@ versions or processors can change the last digits.
 
 ```bibtex
 @article{singh2026ihrs,
-  title  = {Intelligent Hospital Recommendation System using Federated Ensemble Learning and Cost-optimal Matching},
+  title  = {Intelligent Hospital Recommendation System using Federated Ensemble Learning and Cost-based Matching},
   author = {Singh, Himanshu and Pratap, Ajay and Das, Sajal K.},
   year   = {2026}
 }
